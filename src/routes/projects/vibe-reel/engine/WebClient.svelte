@@ -10,7 +10,7 @@
 <div class="page">
 	<div class="appbar" aria-hidden="true">
 		<span class="mark">Vibe<b>Reel</b></span>
-		<span class="avatar">A</span>
+		<span class="avatar">K</span>
 	</div>
 	<div class="panes">
 		<div class="pane">
