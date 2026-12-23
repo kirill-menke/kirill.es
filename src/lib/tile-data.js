@@ -5,7 +5,7 @@ export const projects = {
 		// The tile's one still: the TV player with its controls up
 		screen: '/project-previews/vibe-reel/tv-player.webp',
 		// The tile's headline, from the project page
-		fact: { value: '147', unit: 'KB', caption: 'a whole Jellyfin app for the TV' },
+		fact: { value: '514', unit: 'KB', caption: 'a whole Jellyfin app for the TV' },
 		// Three looks read `screen` and `fact`; switch by changing this one word:
 		// 'glow'      the TV at the left, glowing onto the light tile, the fact on the right
 		// 'stencil'   the screen showing through the fact's giant digits, on a dark wall
