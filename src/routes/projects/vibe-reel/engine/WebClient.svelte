@@ -1,7 +1,7 @@
 <script>
 	/*
 	 * The web client's page, for the browser window drawn round it (BrowserSketch): the app's
-	 * bar over the phone's Home and player screens (from below the status bar), side by side.
+	 * bar over the phone's Home and player screens, side by side, shot in the panes' own shape.
 	 * It fills the box it is given, and everything inside is sized in its own container units.
 	 */
 	import { shots } from './shared.js';
@@ -17,8 +17,8 @@
 			<img
 				src={shots.home.src}
 				alt="The web client: the phone's Home and player screens side by side in a desktop window"
-				width="590"
-				height="1279"
+				width="760"
+				height="814"
 				loading="lazy"
 				decoding="async"
 			/>
@@ -27,8 +27,8 @@
 			<img
 				src={shots.player.src}
 				alt=""
-				width="590"
-				height="1279"
+				width="760"
+				height="814"
 				loading="lazy"
 				decoding="async"
 			/>
@@ -90,12 +90,11 @@
 		background: #101012;
 	}
 
-	/* The status bar is the screenshots' top 90 of 590 px: cut it off (a margin's percentage
-	   is of the pane's width) */
 	.pane img {
 		display: block;
 		width: 100%;
-		height: auto;
-		margin-top: -15.3%;
+		height: 100%;
+		object-fit: cover;
+		object-position: top;
 	}
 </style>

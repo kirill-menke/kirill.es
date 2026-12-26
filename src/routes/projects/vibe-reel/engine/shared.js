@@ -22,9 +22,9 @@ export const copy = {
 };
 
 export const shots = {
-	home: { src: img('iphone-home'), alt: 'iPhone home screen' },
-	player: { src: img('iphone-player'), alt: 'iPhone player' },
+	home: { src: img('web-home'), alt: 'Home screen' },
+	player: { src: img('web-player'), alt: 'Player' },
 	tv: { src: img('tv-player'), alt: 'VibeReel TV player screen' },
 	// The live phone's poster (LivePhone), the demo's Home until the app is up
-	demo: { src: img('iphone-demo'), alt: 'VibeReel on the iPhone: home screen' }
+	demo: { src: img('phone-demo'), alt: 'VibeReel on the iPhone: home screen' }
 };
