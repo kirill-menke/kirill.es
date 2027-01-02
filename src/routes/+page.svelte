@@ -4,15 +4,18 @@
 
 	const homeTiles = [
 		projects.vibeReel,
+		projects.vibeAmp,
 		projects.flags,
+		hobbies.skiingOppdal,
 		hobbies.boulderingRegensburg,
 		books.algorithmsToLiveBy,
-		hobbies.skiingOppdal,
-		books.aLittlePrincess,
 		hobbies.animeFrieren,
 		hobbies.vietnamNinhBinh,
 		hobbies.animeDandadan,
-		hobbies.vietnamSaPhin
+		hobbies.vietnamSaPhin,
+		hobbies.animeHxh,
+		hobbies.vietnamChildren,
+		books.aLittlePrincess
 	];
 
 	// The intro drops in first, then the tiles one after another

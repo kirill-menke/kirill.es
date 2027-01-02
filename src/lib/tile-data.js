@@ -13,6 +13,15 @@ export const projects = {
 		tileType: 'glow',
 		layout: 'wide'
 	},
+	vibeAmp: {
+		name: 'VibeAmp',
+		link: '/projects/vibe-amp',
+		// The tile's headline, from the project page, and the amplifier's lamps
+		fact: { value: '0', unit: 'ms', caption: 'of silence between two songs' },
+		lamps: ['FLAC', 'Atmos', 'DTS', 'AAC', 'Opus'],
+		tileType: 'meter',
+		layout: 'wide'
+	},
 	flags: {
 		name: 'Flags',
 		title: 'flags, one circle',

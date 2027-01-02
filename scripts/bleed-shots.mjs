@@ -1,21 +1,24 @@
 /*
- * Makes the `<name>-bleed.webp` that the VibeReel film strip's frames show
- * (src/routes/projects/vibe-reel/tv-screens/Screen.svelte): the TV shot carried on PAD px past
+ * Makes the `<name>-bleed.webp` that the frames on the project pages' strips show
+ * (src/lib/components/project-page/Screen.svelte): the TV shot carried on PAD px past
  * every edge, so that the frame's border is the picture itself. Out there each pixel is the
  * shot's nearest edge pixel, blurred by a Gaussian of σ its distance from the shot (the clamped
  * image blurred at σ 0.7 × 1.4ⁿ, and the two levels either side of each σ mixed), so the first
  * pixels out are the edge's own. The shot itself is copied in untouched.
  *
- *   node scripts/bleed-shots.mjs                all four shots
- *   node scripts/bleed-shots.mjs tv-home ...    only these
+ *   node scripts/bleed-shots.mjs                          all of both pages' shots
+ *   node scripts/bleed-shots.mjs vibe-reel/tv-home ...    only these
  *
- * Run it again whenever a shot changes (they come from vibe-reel's demo/tv-shots.mjs). Needs
- * ImageMagick 7 (`magick`) on the PATH.
+ * Run it again whenever a shot changes (they come from demo/tv-shots.mjs in the vibe-reel and
+ * vibe-amp repos). Needs ImageMagick 7 (`magick`) on the PATH.
  */
 import { execFileSync } from 'node:child_process';
 
-const DIR = new URL('../static/project-previews/vibe-reel/', import.meta.url).pathname;
-const SHOTS = ['tv-home', 'tv-detail', 'tv-player', 'tv-search'];
+const DIR = new URL('../static/project-previews/', import.meta.url).pathname;
+const SHOTS = [
+	...['tv-home', 'tv-detail', 'tv-player', 'tv-search'].map((name) => `vibe-reel/${name}`),
+	...['tv-home', 'tv-albums', 'tv-player', 'tv-search'].map((name) => `vibe-amp/${name}`)
+];
 // Screen.svelte lays the bleed out by this margin: 160 of 1600 × 1040 round a 1280 × 720 shot
 const PAD = 160;
 const QUALITY = '88';

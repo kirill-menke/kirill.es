@@ -6,6 +6,7 @@ import FlagsFanTile from './FlagsFanTile.svelte';
 import HobbyFadeTile from './HobbyFadeTile.svelte';
 import HobbySlideTile from './HobbySlideTile.svelte';
 import ProjectGlowTile from './ProjectGlowTile.svelte';
+import ProjectMeterTile from './ProjectMeterTile.svelte';
 import ProjectScrapbookTile from './ProjectScrapbookTile.svelte';
 import ProjectStencilTile from './ProjectStencilTile.svelte';
 
@@ -17,6 +18,7 @@ export const tiles = {
 	corner: { component: FlagsCornerTile, enterY: -15 },
 	chips: { component: FlagsChipsTile, enterY: -15 },
 	glow: { component: ProjectGlowTile, enterY: -15 },
+	meter: { component: ProjectMeterTile, enterY: -15 },
 	stencil: { component: ProjectStencilTile, enterY: -15 },
 	scrapbook: { component: ProjectScrapbookTile, enterY: -15 },
 	fade: { component: HobbyFadeTile, enterY: -20 },
