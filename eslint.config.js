@@ -7,7 +7,7 @@ import globals from 'globals';
 export default defineConfig(
 	includeIgnoreFile(fileURLToPath(new URL('.gitignore', import.meta.url))),
 	// Built by vibe-reel's demo/: minified bundles and its service worker
-	globalIgnores(['static/vibe-reel-demo/']),
+	globalIgnores(['static/vibe-reel-demo/', 'static/vibe-amp-demo/']),
 	js.configs.recommended,
 	svelte.configs.recommended,
 	{

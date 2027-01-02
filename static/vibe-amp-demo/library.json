@@ -1,0 +1,3739 @@
+{
+  "albums": [
+    {
+      "key": "directionless-ep",
+      "title": "Directionless EP",
+      "artist": "Broke For Free",
+      "year": 2011,
+      "date": "2011-01-18",
+      "type": "ep",
+      "genres": [
+        "Electronic",
+        "Hip-Hop"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "source": "https://archive.org/details/DirectionlessEP",
+      "image": "directionless-ep",
+      "gain": -7.1,
+      "songs": [
+        {
+          "key": "directionless-ep-1",
+          "title": "Night Owl",
+          "artists": [
+            "Broke For Free"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 194.07,
+          "bytes": 2531077,
+          "kbps": 104,
+          "gain": -7,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1377,
+            "sampleRate": 44100,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "directionless-ep-5",
+          "title": "Mell’s Parade",
+          "artists": [
+            "Broke For Free"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 198.095,
+          "bytes": 2656255,
+          "kbps": 107,
+          "gain": -5.5,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1517,
+            "sampleRate": 44100,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "directionless-ep-6",
+          "title": "Only Instrumental",
+          "artists": [
+            "Broke For Free"
+          ],
+          "disc": 1,
+          "number": 6,
+          "seconds": 158.609,
+          "bytes": 2204653,
+          "kbps": 111,
+          "gain": -8.4,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1573,
+            "sampleRate": 44100,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "slam-funk",
+      "title": "Slam Funk",
+      "artist": "Broke For Free",
+      "year": 2010,
+      "date": "2010-09-01",
+      "type": "album",
+      "genres": [
+        "Funk",
+        "Electronic"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "source": "https://archive.org/details/Slam_Funk-7603",
+      "image": "slam-funk",
+      "gain": -8.2,
+      "songs": [
+        {
+          "key": "slam-funk-7",
+          "title": "At The Count",
+          "artists": [
+            "Broke For Free"
+          ],
+          "disc": 1,
+          "number": 7,
+          "seconds": 246.627,
+          "bytes": 3668074,
+          "kbps": 119,
+          "gain": -8.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "slam-funk-8",
+          "title": "Living In Reverse",
+          "artists": [
+            "Broke For Free"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 208.013,
+          "bytes": 2998974,
+          "kbps": 115,
+          "gain": -8.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "ghosts-i-iv",
+      "title": "Ghosts I–IV",
+      "artist": "Nine Inch Nails",
+      "year": 2008,
+      "date": "2008-03-02",
+      "type": "album",
+      "genres": [
+        "Ambient",
+        "Industrial"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0 US",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "source": "https://archive.org/details/nineinchnails_ghosts_I_IV",
+      "image": "ghosts-i-iv",
+      "gain": -7.7,
+      "songs": [
+        {
+          "key": "ghosts-i-iv-1",
+          "title": "1 Ghosts I",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 168.835,
+          "bytes": 2586682,
+          "kbps": 123,
+          "gain": -3,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 612,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "ghosts-i-iv-4",
+          "title": "4 Ghosts I",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 133.009,
+          "bytes": 1390915,
+          "kbps": 84,
+          "gain": -9.2,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 822,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "ghosts-i-iv-14",
+          "title": "14 Ghosts II",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 14,
+          "seconds": 185.593,
+          "bytes": 2287883,
+          "kbps": 99,
+          "gain": -7.6,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 883,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "ghosts-i-iv-31",
+          "title": "31 Ghosts IV",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 31,
+          "seconds": 145.556,
+          "bytes": 1933571,
+          "kbps": 106,
+          "gain": -9.1,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1072,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "the-slip",
+      "title": "The Slip",
+      "artist": "Nine Inch Nails",
+      "year": 2008,
+      "date": "2008-05-05",
+      "type": "album",
+      "genres": [
+        "Industrial Rock"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0 US",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "source": "https://archive.org/details/nine_inch_nails_the_slip",
+      "image": "the-slip",
+      "gain": -10.5,
+      "songs": [
+        {
+          "key": "the-slip-1",
+          "title": "999,999",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 85.159,
+          "bytes": 1140646,
+          "kbps": 107,
+          "gain": 6.2,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 541,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 84.52,
+              "text": "How did I slip into...?"
+            }
+          ]
+        },
+        {
+          "key": "the-slip-2",
+          "title": "1,000,000",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 236.197,
+          "bytes": 2684850,
+          "kbps": 91,
+          "gain": -11.2,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1058,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 0,
+              "text": ""
+            },
+            {
+              "t": 20.43,
+              "text": "Kind of hard"
+            },
+            {
+              "t": 22.2,
+              "text": "Hard to see"
+            },
+            {
+              "t": 23.96,
+              "text": "When you crawl"
+            },
+            {
+              "t": 25.76,
+              "text": "On your hands and your knees"
+            },
+            {
+              "t": 27.48,
+              "text": "With your face"
+            },
+            {
+              "t": 29.28,
+              "text": "In the trough"
+            },
+            {
+              "t": 30.99,
+              "text": "Wait your turn"
+            },
+            {
+              "t": 32.72,
+              "text": "While they finish you off"
+            },
+            {
+              "t": 34.55,
+              "text": "Don't know when it started"
+            },
+            {
+              "t": 36.31,
+              "text": "Don't know how"
+            },
+            {
+              "t": 38.03,
+              "text": "Should have found out"
+            },
+            {
+              "t": 39.78,
+              "text": "Should have happened by now"
+            },
+            {
+              "t": 41.55,
+              "text": "Got these lines"
+            },
+            {
+              "t": 43.31,
+              "text": "On my face"
+            },
+            {
+              "t": 45.03,
+              "text": "After all this time"
+            },
+            {
+              "t": 46.82,
+              "text": "And i still haven't found my place"
+            },
+            {
+              "t": 49.4,
+              "text": ""
+            },
+            {
+              "t": 63.72,
+              "text": "I jump from every rooftop"
+            },
+            {
+              "t": 70.8,
+              "text": "So high so far to fall"
+            },
+            {
+              "t": 77.8,
+              "text": "I feel a million miles away"
+            },
+            {
+              "t": 84.89,
+              "text": "I don't feel any thing at all"
+            },
+            {
+              "t": 89.96,
+              "text": ""
+            },
+            {
+              "t": 94.6,
+              "text": "I wake up"
+            },
+            {
+              "t": 96.36,
+              "text": "On the floor"
+            },
+            {
+              "t": 98.08,
+              "text": "Start it up again"
+            },
+            {
+              "t": 99.8,
+              "text": "Like it matters anymore"
+            },
+            {
+              "t": 101.6,
+              "text": "I don't know"
+            },
+            {
+              "t": 103.4,
+              "text": "If it does"
+            },
+            {
+              "t": 105.12,
+              "text": "Is this really all"
+            },
+            {
+              "t": 106.85,
+              "text": "That there ever was?"
+            },
+            {
+              "t": 108.77,
+              "text": "Put the gun"
+            },
+            {
+              "t": 110.44,
+              "text": "In my mouth"
+            },
+            {
+              "t": 112.16,
+              "text": "Close your eyes"
+            },
+            {
+              "t": 113.92,
+              "text": "Blow my f**king brains out"
+            },
+            {
+              "t": 115.76,
+              "text": "Pretty patterns"
+            },
+            {
+              "t": 117.48,
+              "text": "On the floor"
+            },
+            {
+              "t": 119.28,
+              "text": "That's enough for you"
+            },
+            {
+              "t": 121.03,
+              "text": "But i still need more"
+            },
+            {
+              "t": 123.66,
+              "text": "I jump from every rooftop"
+            },
+            {
+              "t": 130.81,
+              "text": "So high so far to fall"
+            },
+            {
+              "t": 137.81,
+              "text": "I feel a million miles away"
+            },
+            {
+              "t": 144.82,
+              "text": "I don't feel any thing at all"
+            },
+            {
+              "t": 151.93,
+              "text": "I jump from every rooftop (Is this really all?)"
+            },
+            {
+              "t": 159.07,
+              "text": "So high so far to fall"
+            },
+            {
+              "t": 166.03,
+              "text": "I feel a million miles away"
+            },
+            {
+              "t": 172.22,
+              "text": "(I don't feel) I don't feel any thing at all"
+            },
+            {
+              "t": 180.7,
+              "text": "I don't feel any thing"
+            },
+            {
+              "t": 187.7,
+              "text": "I don't feel any thing"
+            },
+            {
+              "t": 194.83,
+              "text": "I don't feel any thing"
+            },
+            {
+              "t": 201.86,
+              "text": "I don't feel any thing"
+            },
+            {
+              "t": 208.86,
+              "text": "I don't feel any thing (A million miles away)"
+            },
+            {
+              "t": 216.05,
+              "text": "I don't feel any thing (A million miles away)"
+            },
+            {
+              "t": 223.09,
+              "text": "I don't feel any thing (A million miles away)"
+            },
+            {
+              "t": 230.09,
+              "text": "I don't feel any thing"
+            },
+            {
+              "t": 236.19,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "key": "the-slip-3",
+          "title": "Letting You",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 229.51,
+          "bytes": 3103078,
+          "kbps": 108,
+          "gain": -11,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1075,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 26.23,
+              "text": "The sky is painted black"
+            },
+            {
+              "t": 28.78,
+              "text": "The smoke pours out the stack"
+            },
+            {
+              "t": 31.4,
+              "text": "One hand upon your heart"
+            },
+            {
+              "t": 34.02,
+              "text": "One hand behind your back"
+            },
+            {
+              "t": 36.59,
+              "text": "You train us how to act"
+            },
+            {
+              "t": 39.35,
+              "text": "You keep the fear intact"
+            },
+            {
+              "t": 42.01,
+              "text": "The imminent attack"
+            },
+            {
+              "t": 44.4,
+              "text": "Everything is right on track"
+            },
+            {
+              "t": 47.01,
+              "text": "And we are letting you get away"
+            },
+            {
+              "t": 49.31,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 52.06,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 54.65,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 57.31,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 60.35,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 63.01,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 65.36,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 84.34,
+              "text": "Upon our plates to feed"
+            },
+            {
+              "t": 87.05,
+              "text": "The dying left to bleed"
+            },
+            {
+              "t": 89.39,
+              "text": "How much we really need"
+            },
+            {
+              "t": 91.95,
+              "text": "Your politics of greed"
+            },
+            {
+              "t": 94.59,
+              "text": "The cancer takes ahold"
+            },
+            {
+              "t": 97.43,
+              "text": "The wolf is in the fold"
+            },
+            {
+              "t": 99.93,
+              "text": "Our destiny's been sold"
+            },
+            {
+              "t": 102.47,
+              "text": "We do just what we're told"
+            },
+            {
+              "t": 104.89,
+              "text": "And we are letting you get away"
+            },
+            {
+              "t": 107.17,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 109.87,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 112.57,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 115.31,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 118.23,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 120.79,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 123.37,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 137.12,
+              "text": "Your armies filled with hate"
+            },
+            {
+              "t": 139.44,
+              "text": "Believing your charade"
+            },
+            {
+              "t": 142.11,
+              "text": "Begin to suffocate"
+            },
+            {
+              "t": 144.72,
+              "text": "For us it's far too late"
+            },
+            {
+              "t": 147.01,
+              "text": "And we are letting you get away"
+            },
+            {
+              "t": 149.57,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 152.09,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 154.83,
+              "text": "We are letting you get away"
+            },
+            {
+              "t": 157.44,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 160.26,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 163.02,
+              "text": "We are letting you get away (get away with it)"
+            },
+            {
+              "t": 165.7,
+              "text": "We are letting you get away (get away with it)"
+            }
+          ]
+        },
+        {
+          "key": "the-slip-4",
+          "title": "Discipline",
+          "artists": [
+            "Nine Inch Nails"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 259.183,
+          "bytes": 3552675,
+          "kbps": 110,
+          "gain": -9.1,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1044,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 20.86,
+              "text": "Am I"
+            },
+            {
+              "t": 22.79,
+              "text": "Am I still tough enough?"
+            },
+            {
+              "t": 25.87,
+              "text": "Feels like I'm wearin' down, down, down, down down"
+            },
+            {
+              "t": 30.89,
+              "text": "Is my visciousness"
+            },
+            {
+              "t": 34.34,
+              "text": "Losing ground, ground, ground, ground, ground?"
+            },
+            {
+              "t": 38.6,
+              "text": "Am I taking too much"
+            },
+            {
+              "t": 41.41,
+              "text": "Did I cross the line, line, line?"
+            },
+            {
+              "t": 46.09,
+              "text": "I need my role in this"
+            },
+            {
+              "t": 49.11,
+              "text": "Very clearly defined"
+            },
+            {
+              "t": 53.92,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 58,
+              "text": "I need your help"
+            },
+            {
+              "t": 62.13,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 65.75,
+              "text": "You know once I start"
+            },
+            {
+              "t": 67.9,
+              "text": "I cannot help myself"
+            },
+            {
+              "t": 71.55,
+              "text": ""
+            },
+            {
+              "t": 77.83,
+              "text": "And now it's starting up"
+            },
+            {
+              "t": 80.82,
+              "text": "Feels like I'm losing touch"
+            },
+            {
+              "t": 85.25,
+              "text": "Ooh, and nothing matters to me"
+            },
+            {
+              "t": 88.52,
+              "text": "Nothing matters this much"
+            },
+            {
+              "t": 93.46,
+              "text": "I see you left a mark"
+            },
+            {
+              "t": 96.4,
+              "text": "Up and down my skin, skin, skin"
+            },
+            {
+              "t": 101.49,
+              "text": "I don't know where I end"
+            },
+            {
+              "t": 104.15,
+              "text": "And where you begin"
+            },
+            {
+              "t": 109.28,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 113.29,
+              "text": "I need your help"
+            },
+            {
+              "t": 117.05,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 120.74,
+              "text": "You know once I start"
+            },
+            {
+              "t": 122.94,
+              "text": "I cannot help myself"
+            },
+            {
+              "t": 127.11,
+              "text": ""
+            },
+            {
+              "t": 162.34,
+              "text": "(I cannot stop myself)"
+            },
+            {
+              "t": 168.64,
+              "text": "(Once I start, I cannot stop myself)"
+            },
+            {
+              "t": 174.18,
+              "text": "And you know, once I start"
+            },
+            {
+              "t": 178.34,
+              "text": "I cannot stop myself"
+            },
+            {
+              "t": 181.71,
+              "text": "And you know, once I start"
+            },
+            {
+              "t": 186.18,
+              "text": "I cannot stop myself"
+            },
+            {
+              "t": 189.83,
+              "text": "And you know, once I start"
+            },
+            {
+              "t": 193.72,
+              "text": "I cannot stop myself"
+            },
+            {
+              "t": 197.74,
+              "text": "And you know, once I start"
+            },
+            {
+              "t": 201.56,
+              "text": "I cannot stop myself"
+            },
+            {
+              "t": 203.67,
+              "text": "I need your discipline (and you)"
+            },
+            {
+              "t": 207.59,
+              "text": "I need your help (once I start, I cannot stop myself)"
+            },
+            {
+              "t": 212.08,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 215.42,
+              "text": "(And you know because once I start, I cannot stop myself)"
+            },
+            {
+              "t": 219.72,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 223.18,
+              "text": "And you know once I start, I cannot stop myself"
+            },
+            {
+              "t": 227.58,
+              "text": "I need your discipline"
+            },
+            {
+              "t": 230.7,
+              "text": "And you know because once I start"
+            },
+            {
+              "t": 233.3,
+              "text": "I cannot help myself"
+            },
+            {
+              "t": 237.06,
+              "text": "And you know (once I start, I cannot stop myself)"
+            },
+            {
+              "t": 244.93,
+              "text": "And you know (once I start, I cannot stop myself)"
+            },
+            {
+              "t": 250.36,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-goldberg-variations",
+      "title": "The Open Goldberg Variations",
+      "artist": "Kimiko Ishizaka",
+      "year": 2012,
+      "date": "2012-05-28",
+      "type": "album",
+      "genres": [
+        "Classical"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "https://archive.org/details/OpenGoldbergVariations",
+      "image": "open-goldberg-variations",
+      "gain": 2.4,
+      "songs": [
+        {
+          "key": "open-goldberg-variations-1",
+          "title": "Aria",
+          "artists": [
+            "Kimiko Ishizaka"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 299.52,
+          "bytes": 3929719,
+          "kbps": 105,
+          "gain": 8.6,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 2179,
+            "sampleRate": 96000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "open-goldberg-variations-2",
+          "title": "Variatio 1 a 1 Clav.",
+          "artists": [
+            "Kimiko Ishizaka"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 115.467,
+          "bytes": 1630656,
+          "kbps": 113,
+          "gain": -0.9,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 2358,
+            "sampleRate": 96000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "open-goldberg-variations-3",
+          "title": "Variatio 2 a 1 Clav.",
+          "artists": [
+            "Kimiko Ishizaka"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 123.747,
+          "bytes": 1627092,
+          "kbps": 105,
+          "gain": 4.8,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 2246,
+            "sampleRate": 96000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "open-goldberg-variations-4",
+          "title": "Variatio 3 a 1 Clav. Canone all’Unisuono",
+          "artists": [
+            "Kimiko Ishizaka"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 116.773,
+          "bytes": 1600298,
+          "kbps": 110,
+          "gain": 1.8,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 2298,
+            "sampleRate": 96000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "open-goldberg-variations-5",
+          "title": "Variatio 4 a 1 Clav.",
+          "artists": [
+            "Kimiko Ishizaka"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 68.573,
+          "bytes": 949426,
+          "kbps": 111,
+          "gain": 0.3,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 2329,
+            "sampleRate": 96000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "guess-whos-a-mess",
+      "title": "Guess Who’s a Mess",
+      "artist": "Brad Sucks",
+      "year": 2012,
+      "date": "2012-11-02",
+      "type": "album",
+      "genres": [
+        "Indie Rock"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      "source": "https://archive.org/details/jamendo-117853",
+      "image": "guess-whos-a-mess",
+      "gain": -10,
+      "songs": [
+        {
+          "key": "guess-whos-a-mess-1",
+          "title": "In Your Face",
+          "artists": [
+            "Brad Sucks"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 201,
+          "bytes": 2550951,
+          "kbps": 102,
+          "gain": -9.4,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 227,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "guess-whos-a-mess-4",
+          "title": "Guess Who’s a Mess",
+          "artists": [
+            "Brad Sucks"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 197,
+          "bytes": 2880479,
+          "kbps": 117,
+          "gain": -10.4,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 225,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "guess-whos-a-mess-9",
+          "title": "Fluoride",
+          "artists": [
+            "Brad Sucks"
+          ],
+          "disc": 1,
+          "number": 9,
+          "seconds": 222.5,
+          "bytes": 2914955,
+          "kbps": 105,
+          "gain": -10.3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 232,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 15.57,
+              "text": "Thanks for picking up my broken teeth"
+            },
+            {
+              "t": 18.23,
+              "text": "I spit em out cause i can't swallow anything"
+            },
+            {
+              "t": 23.6,
+              "text": "Mouthwash is pumping through my veins"
+            },
+            {
+              "t": 26.43,
+              "text": "Just to help me get me on my feet and clean again"
+            },
+            {
+              "t": 30,
+              "text": "Coming straight out of your mouth"
+            },
+            {
+              "t": 32.72,
+              "text": "And into the ground"
+            },
+            {
+              "t": 38.23,
+              "text": "Coming straight out of your mouth"
+            },
+            {
+              "t": 40.94,
+              "text": "And into the ground"
+            },
+            {
+              "t": 46.44,
+              "text": "Taste the flavor i'll be taking pains"
+            },
+            {
+              "t": 48.21,
+              "text": "To do the things i gotta do to be the same"
+            },
+            {
+              "t": 51.86,
+              "text": "I don't feel the way i think i seem"
+            },
+            {
+              "t": 56.48,
+              "text": "Maybe i can work it out in surgery"
+            },
+            {
+              "t": 61.86,
+              "text": "Coming straight out of your mouth"
+            },
+            {
+              "t": 63.69,
+              "text": "And into the ground"
+            },
+            {
+              "t": 69.17,
+              "text": "Coming straight out of your mouth"
+            },
+            {
+              "t": 71.85,
+              "text": "And into the ground"
+            },
+            {
+              "t": 84.68,
+              "text": "It's the same thing out of your mouth"
+            },
+            {
+              "t": 87.34,
+              "text": "A little fluoride"
+            },
+            {
+              "t": 92.82,
+              "text": "It's the same thing out of your mouth"
+            },
+            {
+              "t": 95.52,
+              "text": "A little fluoride"
+            },
+            {
+              "t": 100.98,
+              "text": "It's the same thing out of your mouth"
+            },
+            {
+              "t": 103.77,
+              "text": "A little fluoride"
+            },
+            {
+              "t": 108.24,
+              "text": "It's the same thing out of your mouth"
+            },
+            {
+              "t": 111.06,
+              "text": "A little fluoride"
+            },
+            {
+              "t": 117.35,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "the-politics-of-desire",
+      "title": "The Politics of Desire",
+      "artist": "Revolution Void",
+      "year": 2008,
+      "date": "2008-09-25",
+      "type": "album",
+      "genres": [
+        "Nu Jazz",
+        "Electronic"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "source": "https://archive.org/details/RevolutionVoid-ThePoliticsOfDesire",
+      "image": "the-politics-of-desire",
+      "gain": -5.9,
+      "songs": [
+        {
+          "key": "the-politics-of-desire-3",
+          "title": "Someone Else’s Memories",
+          "artists": [
+            "Revolution Void"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 223.606,
+          "bytes": 3247982,
+          "kbps": 116,
+          "gain": -6.1,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 959,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "the-politics-of-desire-9",
+          "title": "The Narrative Changes",
+          "artists": [
+            "Revolution Void"
+          ],
+          "disc": 1,
+          "number": 9,
+          "seconds": 137.626,
+          "bytes": 1958314,
+          "kbps": 114,
+          "gain": -5.6,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 699,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "increase-the-dosage",
+      "title": "Increase the Dosage",
+      "artist": "Revolution Void",
+      "year": 2004,
+      "date": null,
+      "type": "album",
+      "genres": [
+        "Nu Jazz",
+        "Electronic"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "source": "https://archive.org/details/RevolutionVoid-IncreaseTheDosage2004",
+      "image": "increase-the-dosage",
+      "gain": -2.4,
+      "songs": [
+        {
+          "key": "increase-the-dosage-7",
+          "title": "Weekend Amnesia",
+          "artists": [
+            "Revolution Void"
+          ],
+          "disc": 1,
+          "number": 7,
+          "seconds": 230.864,
+          "bytes": 3331696,
+          "kbps": 115,
+          "gain": -2.1,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 665,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "increase-the-dosage-8",
+          "title": "Obscure Terrain",
+          "artists": [
+            "Revolution Void"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 223.469,
+          "bytes": 3213063,
+          "kbps": 115,
+          "gain": -2.8,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 713,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "ashes",
+      "title": "Ashes",
+      "artist": "Josh Woodward",
+      "year": 2010,
+      "date": "2010-11-16",
+      "type": "album",
+      "genres": [
+        "Folk",
+        "Singer-Songwriter"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "source": "https://archive.org/details/JoshWoodward-Ashes",
+      "image": "ashes",
+      "gain": -8.6,
+      "songs": [
+        {
+          "key": "ashes-1",
+          "title": "Let It In",
+          "artists": [
+            "Josh Woodward"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 241.64,
+          "bytes": 2918146,
+          "kbps": 97,
+          "gain": -7.6,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 0.23,
+              "text": "It starts with an itch and a tingle"
+            },
+            {
+              "t": 3.95,
+              "text": "Then it builds and expands"
+            },
+            {
+              "t": 8.05,
+              "text": "And suddenly all at once my legs won't let me stand"
+            },
+            {
+              "t": 15.54,
+              "text": "I scratch till my fingers go numb"
+            },
+            {
+              "t": 19.97,
+              "text": "But my skin never bleeds"
+            },
+            {
+              "t": 24.74,
+              "text": "A silent accomplice waits and feeds when I'm asleep"
+            },
+            {
+              "t": 32.06,
+              "text": "There's something that lives inside me"
+            },
+            {
+              "t": 36.06,
+              "text": "I promise I never let it in"
+            },
+            {
+              "t": 46.95,
+              "text": "It grows and divides inside me"
+            },
+            {
+              "t": 52.75,
+              "text": "It's making a home beneath my skin"
+            },
+            {
+              "t": 72.46,
+              "text": "The seeds have been buried deeply"
+            },
+            {
+              "t": 76.15,
+              "text": "The roots are in place"
+            },
+            {
+              "t": 80.36,
+              "text": "It's crowding the sun and it's darkened my days"
+            },
+            {
+              "t": 88.32,
+              "text": "I've taken it all for granted"
+            },
+            {
+              "t": 91.99,
+              "text": "But now it's too late"
+            },
+            {
+              "t": 96.23,
+              "text": "There's nothing that's left to do but wait"
+            },
+            {
+              "t": 103.45,
+              "text": "There's something that lives inside me"
+            },
+            {
+              "t": 107.87,
+              "text": "I promise I never let it in"
+            },
+            {
+              "t": 119.85,
+              "text": "It grows and divides inside me"
+            },
+            {
+              "t": 123.82,
+              "text": "It's making a home beneath my skin"
+            },
+            {
+              "t": 173.93,
+              "text": "It starts with an itch and a tingle"
+            },
+            {
+              "t": 178.42,
+              "text": "Then it builds and expands"
+            },
+            {
+              "t": 182.41,
+              "text": "And suddenly all at once my legs won't let me stand"
+            },
+            {
+              "t": 189.95,
+              "text": "I scratch till my fingers go numb"
+            },
+            {
+              "t": 193.83,
+              "text": "But my skin never bleeds"
+            },
+            {
+              "t": 198.1,
+              "text": "A silent accomplice waits and feeds when I'm asleep"
+            },
+            {
+              "t": 207.75,
+              "text": "There's something that lives inside me"
+            },
+            {
+              "t": 212.03,
+              "text": "I promise I never let it in"
+            },
+            {
+              "t": 223.34,
+              "text": "It grows and divides inside me"
+            },
+            {
+              "t": 227.65,
+              "text": "It's making a home beneath my skin"
+            },
+            {
+              "t": 239.86,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "key": "ashes-3",
+          "title": "Infinite Horizon",
+          "artists": [
+            "Josh Woodward"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 163.796,
+          "bytes": 1961741,
+          "kbps": 96,
+          "gain": -7.5,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 2.3,
+              "text": "Adrift at sea, in the searing sunlight"
+            },
+            {
+              "t": 7.37,
+              "text": "Veering forthright, toward nothingness"
+            },
+            {
+              "t": 13.53,
+              "text": "The ceaseless waves, they will rend and shake us"
+            },
+            {
+              "t": 15.96,
+              "text": "They'll bend and break us, until we quit"
+            },
+            {
+              "t": 23.76,
+              "text": "So lay me down, and let me fall apart"
+            },
+            {
+              "t": 32.11,
+              "text": "We're lost at sea, without a chart"
+            },
+            {
+              "t": 39.99,
+              "text": "Wake me, if we should crash ashore"
+            },
+            {
+              "t": 52.03,
+              "text": "But I refuse to steer her anymore"
+            },
+            {
+              "t": 57.92,
+              "text": "We float alone through this virgin ocean"
+            },
+            {
+              "t": 64.17,
+              "text": "The surging motion, a fate resigned"
+            },
+            {
+              "t": 70.22,
+              "text": "My bones are weak, slowly decomposing"
+            },
+            {
+              "t": 77.43,
+              "text": "The sea is closing down my mind"
+            },
+            {
+              "t": 83.44,
+              "text": "So lay me down, and let me fall apart"
+            },
+            {
+              "t": 88.83,
+              "text": "We're lost at sea, forget the chart"
+            },
+            {
+              "t": 96.59,
+              "text": "Wake me, if we should crash ashore"
+            },
+            {
+              "t": 108.99,
+              "text": "But I refuse to steer her anymore"
+            },
+            {
+              "t": 115.09,
+              "text": "No hope to lose, No hope to lose"
+            },
+            {
+              "t": 127.26,
+              "text": "The infinite horizon wraps around us like a noose"
+            },
+            {
+              "t": 133.26,
+              "text": "But hangs so loose"
+            },
+            {
+              "t": 140.03,
+              "text": "Wake me, if we should crash ashore"
+            },
+            {
+              "t": 152.04,
+              "text": "But I refuse to steer her anymore"
+            },
+            {
+              "t": 156.54,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "key": "ashes-10",
+          "title": "Swimming in Turpentine",
+          "artists": [
+            "Josh Woodward"
+          ],
+          "disc": 1,
+          "number": 10,
+          "seconds": 202.113,
+          "bytes": 2187625,
+          "kbps": 87,
+          "gain": -9.9,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": [
+            {
+              "t": 0.83,
+              "text": "I didn't want to take your honor away"
+            },
+            {
+              "t": 7.82,
+              "text": "You're just another toy to me"
+            },
+            {
+              "t": 11.04,
+              "text": "Discarded prey and I,"
+            },
+            {
+              "t": 14,
+              "text": "I didn't want to hear you crying today"
+            },
+            {
+              "t": 20,
+              "text": "But everything is what it is"
+            },
+            {
+              "t": 22.61,
+              "text": "And you won't stay in pain for long"
+            },
+            {
+              "t": 30.02,
+              "text": "No, you are strong"
+            },
+            {
+              "t": 37.83,
+              "text": "Please, I'm down with a bad disease"
+            },
+            {
+              "t": 41.89,
+              "text": "You're torn and holy"
+            },
+            {
+              "t": 49.38,
+              "text": "My mind, is swimming in turpentine"
+            },
+            {
+              "t": 54.97,
+              "text": "Dissolving slowly"
+            },
+            {
+              "t": 62.55,
+              "text": "You shivered like an earthquake shaking your heart"
+            },
+            {
+              "t": 68.2,
+              "text": "You crack a fissure, exposing every inch of your"
+            },
+            {
+              "t": 72.24,
+              "text": "Deepest part, and I"
+            },
+            {
+              "t": 74.14,
+              "text": "I didn't mean to make you crumble apart"
+            },
+            {
+              "t": 80.77,
+              "text": "But you have got a life a head"
+            },
+            {
+              "t": 82.79,
+              "text": "So go and start to cauterize"
+            },
+            {
+              "t": 90.38,
+              "text": "Your wounded cries"
+            },
+            {
+              "t": 95.6,
+              "text": "Please, I'm down with a bad disease"
+            },
+            {
+              "t": 102.29,
+              "text": "You're torn and holy"
+            },
+            {
+              "t": 107.96,
+              "text": "My mind, is swimming in turpentine"
+            },
+            {
+              "t": 116.34,
+              "text": "Dissolving slowly"
+            },
+            {
+              "t": 121.01,
+              "text": ""
+            },
+            {
+              "t": 134.09,
+              "text": "(One, two, three, four)"
+            },
+            {
+              "t": 149.69,
+              "text": "Please, I'm down with a bad disease"
+            },
+            {
+              "t": 154.64,
+              "text": "You're torn and holy"
+            },
+            {
+              "t": 161,
+              "text": "My mind, is swimming in turpentine"
+            },
+            {
+              "t": 167.06,
+              "text": "Dissolving slowly"
+            },
+            {
+              "t": 170.59,
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "twilight-safari",
+      "title": "Twilight Safari",
+      "artist": "The Polish Ambassador",
+      "year": 2018,
+      "date": "2018-05-09",
+      "type": "album",
+      "genres": [
+        "Electronic",
+        "World"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0 US",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "source": "https://archive.org/details/ThePolishAmbassadorTwilightSafariFrostClickFrostWireCreativeCommons",
+      "image": "twilight-safari",
+      "gain": -9,
+      "songs": [
+        {
+          "key": "twilight-safari-4",
+          "title": "Interdimensional Panic Club",
+          "artists": [
+            "The Polish Ambassador"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 237.349,
+          "bytes": 3438410,
+          "kbps": 116,
+          "gain": -9.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 192,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "twilight-safari-13",
+          "title": "The Bengali Bustle",
+          "artists": [
+            "The Polish Ambassador"
+          ],
+          "disc": 1,
+          "number": 13,
+          "seconds": 238.263,
+          "bytes": 3308018,
+          "kbps": 111,
+          "gain": -8.3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 192,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "the-pirate-and-the-dancer",
+      "title": "The Pirate and the Dancer",
+      "artist": "Rolemusic",
+      "year": 2013,
+      "date": "2013-09-01",
+      "type": "album",
+      "genres": [
+        "Chiptune"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      "source": "https://archive.org/details/enrmp329_rolemusic_-_the_pirate_and_the_dancer",
+      "image": "the-pirate-and-the-dancer",
+      "gain": -2.5,
+      "songs": [
+        {
+          "key": "the-pirate-and-the-dancer-2",
+          "title": "Chasing The Port Chains",
+          "artists": [
+            "Rolemusic"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 159.094,
+          "bytes": 1306331,
+          "kbps": 66,
+          "gain": -2.5,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 1
+          },
+          "lyrics": null
+        },
+        {
+          "key": "the-pirate-and-the-dancer-3",
+          "title": "Crush At Maracas Bar",
+          "artists": [
+            "Rolemusic"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 202.568,
+          "bytes": 1789611,
+          "kbps": 71,
+          "gain": -2.3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 1
+          },
+          "lyrics": null
+        },
+        {
+          "key": "the-pirate-and-the-dancer-4",
+          "title": "The Pirate And The Dancer",
+          "artists": [
+            "Rolemusic"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 243.867,
+          "bytes": 1956186,
+          "kbps": 64,
+          "gain": -2.5,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 1
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "resistor-anthems",
+      "title": "Resistor Anthems",
+      "artist": "Eric Skiff",
+      "year": 2008,
+      "date": null,
+      "type": "album",
+      "genres": [
+        "Chiptune"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "source": "https://archive.org/details/Resistor_Anthems-9016",
+      "image": "resistor-anthems",
+      "gain": -4.4,
+      "songs": [
+        {
+          "key": "resistor-anthems-1",
+          "title": "A Night Of Dizzy Spells",
+          "artists": [
+            "Eric Skiff"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 114.155,
+          "bytes": 1454203,
+          "kbps": 102,
+          "gain": -5.7,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 257,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "resistor-anthems-2",
+          "title": "Underclocked (underunderclocked mix)",
+          "artists": [
+            "Eric Skiff"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 188.97,
+          "bytes": 1914501,
+          "kbps": 81,
+          "gain": -4.1,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 246,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "resistor-anthems-3",
+          "title": "Chibi Ninja",
+          "artists": [
+            "Eric Skiff"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 123.35,
+          "bytes": 1242466,
+          "kbps": 81,
+          "gain": -3.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 261,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "let-yourself-be-huge",
+      "title": "Let Yourself Be Huge",
+      "artist": "Cloudkicker",
+      "year": 2011,
+      "date": "2011-11-17",
+      "type": "album",
+      "genres": [
+        "Post-Rock",
+        "Instrumental"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "source": "https://archive.org/details/CloudkickerLetYourselfBeHuge",
+      "image": "let-yourself-be-huge",
+      "gain": -6,
+      "songs": [
+        {
+          "key": "let-yourself-be-huge-1",
+          "title": "Welcome Back",
+          "artists": [
+            "Cloudkicker"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 102.782,
+          "bytes": 1472896,
+          "kbps": 115,
+          "gain": 2.9,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 578,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "let-yourself-be-huge-3",
+          "title": "The Word Water",
+          "artists": [
+            "Cloudkicker"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 104.655,
+          "bytes": 1306625,
+          "kbps": 100,
+          "gain": -0.9,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 701,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "let-yourself-be-huge-8",
+          "title": "Let Yourself Be Huge",
+          "artists": [
+            "Cloudkicker"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 261.154,
+          "bytes": 3268511,
+          "kbps": 100,
+          "gain": -7.6,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 907,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "calls-and-echoes",
+      "title": "Calls and Echoes",
+      "artist": "Kai Engel",
+      "year": 2014,
+      "date": "2014-01-08",
+      "type": "album",
+      "genres": [
+        "Neoclassical",
+        "Ambient"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "source": "https://archive.org/details/SCL115",
+      "image": "calls-and-echoes",
+      "gain": -7.5,
+      "songs": [
+        {
+          "key": "calls-and-echoes-2",
+          "title": "Calls and Echoes",
+          "artists": [
+            "Kai Engel"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 233.378,
+          "bytes": 3691235,
+          "kbps": 127,
+          "gain": -7.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "calls-and-echoes-5",
+          "title": "Vintage Frames",
+          "artists": [
+            "Kai Engel"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 199.288,
+          "bytes": 2307423,
+          "kbps": 93,
+          "gain": -7.1,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "espers",
+      "title": "Espers",
+      "artist": "Lately Kind of Yeah",
+      "year": 2019,
+      "date": "2019-10-25",
+      "type": "album",
+      "genres": [
+        "Electronic",
+        "Synthwave"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-ND 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      "source": "https://archive.org/details/latelykindofyeah-espers2019",
+      "image": "espers",
+      "gain": -5.7,
+      "songs": [
+        {
+          "key": "espers-3",
+          "title": "Operator",
+          "artists": [
+            "Lately Kind of Yeah"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 211.383,
+          "bytes": 2726352,
+          "kbps": 103,
+          "gain": -5.7,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "espers-5",
+          "title": "Oblivions",
+          "artists": [
+            "Lately Kind of Yeah"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 221.312,
+          "bytes": 2659715,
+          "kbps": 96,
+          "gain": -5.9,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "espers-6",
+          "title": "Astro Nemesis",
+          "artists": [
+            "Lately Kind of Yeah"
+          ],
+          "disc": 1,
+          "number": 6,
+          "seconds": 204.809,
+          "bytes": 3461824,
+          "kbps": 135,
+          "gain": -5.6,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "jazz-u",
+      "title": "Jazz U",
+      "artist": "Antony Raijekov",
+      "year": 2007,
+      "date": null,
+      "type": "album",
+      "genres": [
+        "Jazz",
+        "Downtempo"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      "source": "https://archive.org/details/jamendo-003777",
+      "image": "jazz-u",
+      "gain": -4.3,
+      "songs": [
+        {
+          "key": "jazz-u-1",
+          "title": "Deep blue (2005)",
+          "artists": [
+            "Antony Raijekov"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 202.553,
+          "bytes": 3290179,
+          "kbps": 130,
+          "gain": -3.3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 204,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "jazz-u-3",
+          "title": "Go ’n’ Drop (2003)",
+          "artists": [
+            "Antony Raijekov"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 170.109,
+          "bytes": 1967910,
+          "kbps": 93,
+          "gain": -5.3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 134,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "spectacullah",
+      "title": "Spectacullah",
+      "artist": "Cullah",
+      "year": 2019,
+      "date": "2019-04-27",
+      "type": "album",
+      "genres": [
+        "Funk",
+        "Hip-Hop"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "source": "https://archive.org/details/pandacd-713-spectacullah",
+      "image": "spectacullah",
+      "gain": -8.6,
+      "songs": [
+        {
+          "key": "spectacullah-2",
+          "title": "I Don’t Mind It",
+          "artists": [
+            "Cullah"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 173.531,
+          "bytes": 2158966,
+          "kbps": 100,
+          "gain": -8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "spectacullah-5",
+          "title": "Love You Gotta Be",
+          "artists": [
+            "Cullah"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 130.273,
+          "bytes": 1570532,
+          "kbps": 96,
+          "gain": -8.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "spectacullah-8",
+          "title": "White Crow Flies",
+          "artists": [
+            "Cullah"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 117.603,
+          "bytes": 1142838,
+          "kbps": 78,
+          "gain": -9.4,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "promise",
+      "title": "Promise",
+      "artist": "Lee Rosevere",
+      "year": 2020,
+      "date": "2020-07-06",
+      "type": "album",
+      "genres": [
+        "Chillhop",
+        "Lo-Fi"
+      ],
+      "owned": true,
+      "license": {
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "source": "https://archive.org/details/lee-rosevere-promise",
+      "image": "promise",
+      "gain": -4.6,
+      "songs": [
+        {
+          "key": "promise-1",
+          "title": "What did i miss",
+          "artists": [
+            "Lee Rosevere"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 123.889,
+          "bytes": 2047715,
+          "kbps": 132,
+          "gain": -3.9,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 725,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "promise-4",
+          "title": "Chasing Fireflies",
+          "artists": [
+            "Lee Rosevere"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 149,
+          "bytes": 2297775,
+          "kbps": 123,
+          "gain": -5.1,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 817,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "firebird",
+      "title": "Firebird",
+      "artist": "Cullah",
+      "year": 2022,
+      "date": "2022-04-27",
+      "type": "ep",
+      "genres": [
+        "Hip-Hop",
+        "Folk"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "source": "https://archive.org/details/pandacd-779-firebird",
+      "image": "firebird",
+      "gain": -7.5,
+      "songs": [
+        {
+          "key": "firebird-1",
+          "title": "The Feather",
+          "artists": [
+            "Cullah"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 209.267,
+          "bytes": 2587877,
+          "kbps": 99,
+          "gain": -9.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "firebird-3",
+          "title": "The Golden Apple",
+          "artists": [
+            "Cullah"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 173.505,
+          "bytes": 2039602,
+          "kbps": 94,
+          "gain": -4.1,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "pushing-through-the-pavement",
+      "title": "Pushing Through the Pavement",
+      "artist": "The Polish Ambassador",
+      "year": 2014,
+      "date": "2014-06-10",
+      "type": "album",
+      "genres": [
+        "Electronic",
+        "Funk"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-NC-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      "source": "https://archive.org/details/jamendo-136167",
+      "image": "pushing-through-the-pavement",
+      "gain": -7.9,
+      "songs": [
+        {
+          "key": "pushing-through-the-pavement-8",
+          "title": "Wait For the One That’s Special",
+          "artists": [
+            "The Polish Ambassador",
+            "Sean Haefeli"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 243.78,
+          "bytes": 3281601,
+          "kbps": 108,
+          "gain": -6.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 207,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "pushing-through-the-pavement-9",
+          "title": "Rise and Release",
+          "artists": [
+            "The Polish Ambassador",
+            "Raashan Ahmad"
+          ],
+          "disc": 1,
+          "number": 9,
+          "seconds": 187.074,
+          "bytes": 2116800,
+          "kbps": 91,
+          "gain": -9,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 170,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "the-discovery",
+      "title": "The Discovery",
+      "artist": "Cloudkicker",
+      "year": 2008,
+      "date": "2008-07-15",
+      "type": "album",
+      "genres": [
+        "Progressive Metal",
+        "Instrumental"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "source": "https://cloudkicker.bandcamp.com/album/the-discovery",
+      "image": "the-discovery",
+      "gain": -8.6,
+      "songs": [
+        {
+          "key": "the-discovery-1",
+          "title": "Genesis Device",
+          "artists": [
+            "Cloudkicker"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 129.467,
+          "bytes": 1788093,
+          "kbps": 110,
+          "gain": -10.2,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 940,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "the-discovery-8",
+          "title": "Covington",
+          "artists": [
+            "Cloudkicker"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 150.707,
+          "bytes": 2547816,
+          "kbps": 135,
+          "gain": -6.2,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 796,
+            "sampleRate": 44100,
+            "bitDepth": 16,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "project-monarch",
+      "title": "Project Monarch",
+      "artist": "Tab & Anitek",
+      "year": 2012,
+      "date": "2012-01-18",
+      "type": "album",
+      "genres": [
+        "Trip-Hop",
+        "Instrumental Hip-Hop"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-NC-ND 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+      },
+      "source": "https://archive.org/details/DWK117",
+      "image": "project-monarch",
+      "gain": -2.6,
+      "songs": [
+        {
+          "key": "project-monarch-2",
+          "title": "Dormouse",
+          "artists": [
+            "Tab & Anitek"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 122.805,
+          "bytes": 1696944,
+          "kbps": 111,
+          "gain": -2.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "project-monarch-3",
+          "title": "Computer Bug",
+          "artists": [
+            "Tab & Anitek"
+          ],
+          "disc": 1,
+          "number": 3,
+          "seconds": 126.108,
+          "bytes": 1319244,
+          "kbps": 84,
+          "gain": -3,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "its-time-for-adventure-4",
+      "title": "It’s Time for Adventure! Vol. 4",
+      "artist": "Komiku",
+      "year": 2017,
+      "date": "2017-03-27",
+      "type": "album",
+      "genres": [
+        "Soundtrack",
+        "Chiptune"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "https://archive.org/details/Komiku-Its_Time_For_Adventure_Vol4",
+      "image": "its-time-for-adventure-4",
+      "gain": -2.4,
+      "songs": [
+        {
+          "key": "its-time-for-adventure-4-1",
+          "title": "Opening",
+          "artists": [
+            "Komiku"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 121.462,
+          "bytes": 1295827,
+          "kbps": 85,
+          "gain": -5,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "its-time-for-adventure-4-11",
+          "title": "Wake up, heroic figure",
+          "artists": [
+            "Komiku"
+          ],
+          "disc": 1,
+          "number": 11,
+          "seconds": 177,
+          "bytes": 1867667,
+          "kbps": 84,
+          "gain": 2.7,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "rat-brew",
+      "title": "Rat Brew",
+      "artist": "Waylon Thornton",
+      "year": 2012,
+      "date": "2012-02-21",
+      "type": "album",
+      "genres": [
+        "Garage Rock",
+        "Lo-Fi"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-NC-SA 3.0 US",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      },
+      "source": "https://archive.org/details/Rat_Brew-11143",
+      "image": "rat-brew",
+      "gain": -14.6,
+      "songs": [
+        {
+          "key": "rat-brew-1",
+          "title": "Glitter Maiden",
+          "artists": [
+            "Waylon Thornton"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 91.092,
+          "bytes": 868868,
+          "kbps": 76,
+          "gain": -16.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 256,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "rat-brew-4",
+          "title": "Blue Springs Forever",
+          "artists": [
+            "Waylon Thornton"
+          ],
+          "disc": 1,
+          "number": 4,
+          "seconds": 111.568,
+          "bytes": 1004213,
+          "kbps": 72,
+          "gain": -10.7,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 256,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "kuddelmuddel",
+      "title": "Kuddelmuddel",
+      "artist": "Jahzzar",
+      "year": 2015,
+      "date": "2015-01-20",
+      "type": "album",
+      "genres": [
+        "Electropop",
+        "Instrumental"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "https://archive.org/details/Kuddelmuddel",
+      "image": "kuddelmuddel",
+      "gain": -3.1,
+      "songs": [
+        {
+          "key": "kuddelmuddel-1",
+          "title": "2014",
+          "artists": [
+            "Jahzzar"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 226.667,
+          "bytes": 2814030,
+          "kbps": 99,
+          "gain": -3.8,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1574,
+            "sampleRate": 48000,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "kuddelmuddel-5",
+          "title": "Missing You",
+          "artists": [
+            "Jahzzar"
+          ],
+          "disc": 1,
+          "number": 5,
+          "seconds": 191.111,
+          "bytes": 2648777,
+          "kbps": 111,
+          "gain": -1.8,
+          "original": {
+            "container": "flac",
+            "codec": "flac",
+            "kbps": 1467,
+            "sampleRate": 44100,
+            "bitDepth": 24,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "soulful-filling",
+      "title": "Soulful Filling",
+      "artist": "General Fuzz",
+      "year": 2008,
+      "date": null,
+      "type": "album",
+      "genres": [
+        "Electronic",
+        "Downtempo"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-NC-ND 3.0 US",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/"
+      },
+      "source": "https://archive.org/details/mtk212",
+      "image": "soulful-filling",
+      "gain": -6,
+      "songs": [
+        {
+          "key": "soulful-filling-1",
+          "title": "Eye Heart Knot",
+          "artists": [
+            "General Fuzz"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 240,
+          "bytes": 3492041,
+          "kbps": 116,
+          "gain": -6.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 192,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "soulful-filling-10",
+          "title": "Fuzzy Prayer",
+          "artists": [
+            "General Fuzz"
+          ],
+          "disc": 1,
+          "number": 10,
+          "seconds": 127.188,
+          "bytes": 1854815,
+          "kbps": 117,
+          "gain": -3.1,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 163,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "craters",
+      "title": "Craters: Логанча",
+      "artist": "Tunguska Electronic Music Society",
+      "year": 2013,
+      "date": "2013-09-18",
+      "type": "album",
+      "genres": [
+        "New Age",
+        "Downtempo"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-ND 3.0",
+        "url": "https://creativecommons.org/licenses/by-nd/3.0/"
+      },
+      "source": "https://archive.org/details/jamendo-125667",
+      "image": "craters",
+      "gain": -4.9,
+      "songs": [
+        {
+          "key": "craters-2",
+          "title": "Inner Hive",
+          "artists": [
+            "Xcentric Noizz"
+          ],
+          "disc": 1,
+          "number": 2,
+          "seconds": 178.017,
+          "bytes": 2254164,
+          "kbps": 101,
+          "gain": -5.8,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 191,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "craters-8",
+          "title": "Gryst Devyshki (12 pm MIX)",
+          "artists": [
+            "Panna Cotta"
+          ],
+          "disc": 1,
+          "number": 8,
+          "seconds": 220.452,
+          "bytes": 3167204,
+          "kbps": 115,
+          "gain": -4,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 192,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    },
+    {
+      "key": "modern-antiques",
+      "title": "Modern Antiques Vol 1 & 2",
+      "artist": "Silence Is Sexy",
+      "year": 2012,
+      "date": "2012-12-16",
+      "type": "album",
+      "genres": [
+        "Indie Pop"
+      ],
+      "owned": false,
+      "license": {
+        "name": "CC BY-NC-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+      },
+      "source": "https://archive.org/details/Modern_Antiques_Vol_1__2-13078",
+      "image": "modern-antiques",
+      "gain": -11,
+      "songs": [
+        {
+          "key": "modern-antiques-1",
+          "title": "David And Bathsheba",
+          "artists": [
+            "Silence Is Sexy"
+          ],
+          "disc": 1,
+          "number": 1,
+          "seconds": 156.207,
+          "bytes": 2224550,
+          "kbps": 114,
+          "gain": -12.2,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        },
+        {
+          "key": "modern-antiques-2-2",
+          "title": "Summer",
+          "artists": [
+            "Silence Is Sexy"
+          ],
+          "disc": 2,
+          "number": 2,
+          "seconds": 211.429,
+          "bytes": 2714984,
+          "kbps": 103,
+          "gain": -9.6,
+          "original": {
+            "container": "mp3",
+            "codec": "mp3",
+            "kbps": 320,
+            "sampleRate": 44100,
+            "bitDepth": null,
+            "channels": 2
+          },
+          "lyrics": null
+        }
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "key": "broke-for-free",
+      "name": "Broke For Free",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "nine-inch-nails",
+      "name": "Nine Inch Nails",
+      "image": "artist-nine-inch-nails",
+      "about": {
+        "text": "Nine Inch Nails, commonly abbreviated as NIN (stylized as NIИ), is an American industrial rock band formed by singer, songwriter, multi-instrumentalist, film composer and producer Trent Reznor in 1988 in Cleveland, Ohio. Reznor was the sole permanent member of the band until his frequent collaborator, English musician Atticus Ross, became an official member in 2016. The band's debut album, Pretty Hate Machine (1989), was released via TVT Records.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+        },
+        "area": "Cleveland, Ohio",
+        "begin": 1988,
+        "type": "Group",
+        "genres": [
+          "Industrial Rock",
+          "Alternative Rock",
+          "Electronic"
+        ],
+        "links": [
+          {
+            "name": "Website",
+            "url": "https://www.nin.com/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "kimiko-ishizaka",
+      "name": "Kimiko Ishizaka",
+      "image": "artist-kimiko-ishizaka",
+      "about": {
+        "text": "Kimiko Douglass-Ishizaka (born 4 December 1976) is a German-Japanese composer, pianist, and former Olympic weightlifter and powerlifter. Born in Bonn, Germany, Ishizaka started playing the piano at age four, was a member of the Ishizaka Trio for 16 years with her brothers and graduated from Hochschule für Musik Köln. Ishizaka is part of the Open Goldberg Variations, a Kickstarter-funded, and Bösendorfer-sponsored team that recorded Johann Sebastian Bach's Goldberg Variations and released the score and recordings into the public domain in May 2012.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kimiko_Ishizaka"
+        },
+        "area": "Germany",
+        "begin": 1976,
+        "type": "Person",
+        "genres": [
+          "Classical"
+        ],
+        "links": [
+          {
+            "name": "Bandcamp",
+            "url": "https://kimikoishizaka.bandcamp.com/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brad-sucks",
+      "name": "Brad Sucks",
+      "image": "artist-brad-sucks",
+      "about": null
+    },
+    {
+      "key": "revolution-void",
+      "name": "Revolution Void",
+      "image": null,
+      "about": {
+        "text": "Revolution Void is an electronic jazz music project by Jonah Dempcy. Revolution Void's recordings have included collaborations with Lucas Pickford, Cochemea Gastelum, Michael Shrieve, Seamus Blake and Matthew Garrison. The music of Revolution Void has been released through the Creative Commons.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Revolution_Void"
+        },
+        "area": "United States",
+        "begin": null,
+        "type": "Person",
+        "genres": [
+          "Nu Jazz",
+          "Electronic"
+        ],
+        "links": [
+          {
+            "name": "Bandcamp",
+            "url": "https://revolutionvoid.bandcamp.com/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "josh-woodward",
+      "name": "Josh Woodward",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "the-polish-ambassador",
+      "name": "The Polish Ambassador",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "rolemusic",
+      "name": "Rolemusic",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "eric-skiff",
+      "name": "Eric Skiff",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "cloudkicker",
+      "name": "Cloudkicker",
+      "image": null,
+      "about": {
+        "text": "Cloudkicker is an American post-rock/post-metal musical project based in Columbus, Ohio, created by guitarist Ben Sharp. Sharp, a commercial airline pilot, does not pursue Cloudkicker as a full-time project; he releases his music as \"pay what you want\" under the Creative Commons license through Bandcamp. Sharp composes, records and engineers all his music by himself; while he originally intended a studio-only project due to his distaste for touring, Sharp performed a short tour in 2014 with Intronaut (who acted as his backing band) and Tesseract.",
+        "source": {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cloudkicker"
+        },
+        "area": "Columbus, Ohio",
+        "begin": null,
+        "type": "Person",
+        "genres": [
+          "Post-Rock",
+          "Progressive Metal",
+          "Instrumental"
+        ],
+        "links": [
+          {
+            "name": "Bandcamp",
+            "url": "https://cloudkicker.bandcamp.com/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "kai-engel",
+      "name": "Kai Engel",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "lately-kind-of-yeah",
+      "name": "Lately Kind of Yeah",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "antony-raijekov",
+      "name": "Antony Raijekov",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "cullah",
+      "name": "Cullah",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "lee-rosevere",
+      "name": "Lee Rosevere",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "sean-haefeli",
+      "name": "Sean Haefeli",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "raashan-ahmad",
+      "name": "Raashan Ahmad",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "tab-anitek",
+      "name": "Tab & Anitek",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "komiku",
+      "name": "Komiku",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "waylon-thornton",
+      "name": "Waylon Thornton",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "jahzzar",
+      "name": "Jahzzar",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "general-fuzz",
+      "name": "General Fuzz",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "tunguska-electronic-music-society",
+      "name": "Tunguska Electronic Music Society",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "xcentric-noizz",
+      "name": "Xcentric Noizz",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "panna-cotta",
+      "name": "Panna Cotta",
+      "image": null,
+      "about": null
+    },
+    {
+      "key": "silence-is-sexy",
+      "name": "Silence Is Sexy",
+      "image": null,
+      "about": null
+    }
+  ],
+  "shows": [
+    {
+      "key": "aesop",
+      "title": "Fables of Aesop and Others",
+      "author": "LibriVox",
+      "description": "The old fables in the words of Thomas Bewick’s edition of 1818, each with what there is to learn from it. Read by volunteers.",
+      "image": "aesop",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "source": "https://archive.org/details/fables_of_aesop_2003_librivox",
+      "episodes": [
+        {
+          "key": "aesop-98",
+          "title": "The Mice in Council",
+          "description": "The mice agree that the cat should wear a bell. Then somebody asks who will put it on her.",
+          "seconds": 189.51,
+          "bytes": 968401
+        },
+        {
+          "key": "aesop-85",
+          "title": "The Fox and the Grapes",
+          "description": "A hungry fox can’t reach the grapes, and finds that they are sour anyway.",
+          "seconds": 125.052,
+          "bytes": 640003
+        },
+        {
+          "key": "aesop-40",
+          "title": "The Dog in the Manger",
+          "description": "A dog lies in the hay that he can’t eat, and lets nobody eat who can.",
+          "seconds": 137.139,
+          "bytes": 701548
+        },
+        {
+          "key": "aesop-35",
+          "title": "The Fox and the Crow",
+          "description": "A crow has a piece of cheese, and a fox has something nice to say about her voice.",
+          "seconds": 181.918,
+          "bytes": 929602
+        },
+        {
+          "key": "aesop-33",
+          "title": "The Crow and the Pitcher",
+          "description": "There is water in the pitcher, but too far down. A thirsty crow thinks of a way.",
+          "seconds": 157.051,
+          "bytes": 803022
+        },
+        {
+          "key": "aesop-32",
+          "title": "The Shepherd’s Boy and the Wolf",
+          "description": "A boy cries wolf for fun, until there is one.",
+          "seconds": 150.581,
+          "bytes": 769907
+        }
+      ]
+    },
+    {
+      "key": "nonsense-verses",
+      "title": "Nonsense Verses",
+      "author": "LibriVox",
+      "description": "Edward Lear’s best-loved nonsense, from the Jumblies to the Owl and the Pussycat. Read by Phil Chenevert.",
+      "image": "nonsense-verses",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "https://archive.org/details/nonsenseversesbylear_pc_librivox",
+      "episodes": [
+        {
+          "key": "nonsense-verses-10",
+          "title": "Incidents in the Life of My Uncle Arly",
+          "description": "Uncle Arly wanders the world with a cricket on his nose and shoes that are far too tight.",
+          "seconds": 167.195,
+          "bytes": 854602
+        },
+        {
+          "key": "nonsense-verses-8",
+          "title": "Calico Pie",
+          "description": "The little birds fly away, and they never come back.",
+          "seconds": 95.117,
+          "bytes": 487472
+        },
+        {
+          "key": "nonsense-verses-4",
+          "title": "The Duck and the Kangaroo",
+          "description": "A duck is tired of her pond and asks a kangaroo for a ride around the world.",
+          "seconds": 135.918,
+          "bytes": 695342
+        },
+        {
+          "key": "nonsense-verses-3",
+          "title": "The Broom, the Shovel, the Poker and the Tongs",
+          "description": "They take a drive in the park, and two of them sing of love.",
+          "seconds": 153.835,
+          "bytes": 786704
+        },
+        {
+          "key": "nonsense-verses-2",
+          "title": "The Owl and the Pussycat",
+          "description": "Two friends go to sea in a beautiful pea-green boat.",
+          "seconds": 110.132,
+          "bytes": 563806
+        },
+        {
+          "key": "nonsense-verses-1",
+          "title": "The Jumblies",
+          "description": "They went to sea in a sieve, whatever their friends could say.",
+          "seconds": 278.187,
+          "bytes": 1420049
+        }
+      ]
+    },
+    {
+      "key": "songs-of-innocence",
+      "title": "Songs of Innocence and Experience",
+      "author": "LibriVox",
+      "description": "William Blake’s poems on the two contrary states of the human soul, one at a time. Read by volunteers.",
+      "image": "songs-of-innocence",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "source": "https://archive.org/details/songs_innocence_experience_librivox",
+      "episodes": [
+        {
+          "key": "songs-of-innocence-40",
+          "title": "A Poison Tree",
+          "description": "Anger that is told ends. Anger that is kept bears an apple.",
+          "seconds": 123.063,
+          "bytes": 629834
+        },
+        {
+          "key": "songs-of-innocence-37",
+          "title": "London",
+          "description": "A walk through the streets near the Thames, and what can be heard there.",
+          "seconds": 122.07,
+          "bytes": 624859
+        },
+        {
+          "key": "songs-of-innocence-31",
+          "title": "The Tiger",
+          "description": "Who made something so fearful, and was it the one who made the lamb?",
+          "seconds": 157.832,
+          "bytes": 807044
+        },
+        {
+          "key": "songs-of-innocence-14",
+          "title": "Night",
+          "description": "The sun goes down, and angels look after the birds, the sheep and even the lions.",
+          "seconds": 172.513,
+          "bytes": 881803
+        },
+        {
+          "key": "songs-of-innocence-7",
+          "title": "The Chimney-Sweeper",
+          "description": "Little Tom Dacre dreams of a green plain and a river, and goes back to work in the cold.",
+          "seconds": 163.527,
+          "bytes": 835918
+        },
+        {
+          "key": "songs-of-innocence-4",
+          "title": "The Lamb",
+          "description": "A child asks a lamb who made it, and knows the answer.",
+          "seconds": 87.693,
+          "bytes": 449541
+        }
+      ]
+    },
+    {
+      "key": "alphabet-of-history",
+      "title": "An Alphabet of History",
+      "author": "LibriVox",
+      "description": "History’s great names from A to Z, in comic verses that Wilbur D. Nesbit wrote for a Chicago newspaper. Read by volunteers.",
+      "image": "alphabet-of-history",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "source": "https://archive.org/details/alphabet_history_1208_librivox",
+      "episodes": [
+        {
+          "key": "alphabet-of-history-19",
+          "title": "Shakspeare",
+          "description": "S is for the playwright whose name can be spelled in more than one way.",
+          "seconds": 141.889,
+          "bytes": 725636
+        },
+        {
+          "key": "alphabet-of-history-16",
+          "title": "Pepys",
+          "description": "P is for the man who wrote everything down in his diary.",
+          "seconds": 154.042,
+          "bytes": 787607
+        },
+        {
+          "key": "alphabet-of-history-14",
+          "title": "Newton",
+          "description": "N is for Isaac Newton and what an apple had to do with it.",
+          "seconds": 149.585,
+          "bytes": 764933
+        },
+        {
+          "key": "alphabet-of-history-4",
+          "title": "Diogenes",
+          "description": "D is for the philosopher who took a lantern and looked for an honest man.",
+          "seconds": 128.132,
+          "bytes": 655603
+        },
+        {
+          "key": "alphabet-of-history-3",
+          "title": "Christopher Columbus",
+          "description": "C is for the sailor who knew what to do with an egg, and found America.",
+          "seconds": 130.314,
+          "bytes": 666732
+        },
+        {
+          "key": "alphabet-of-history-1",
+          "title": "Alexander the Great",
+          "description": "A is for the king who ran out of countries to fight.",
+          "seconds": 128.163,
+          "bytes": 655850
+        }
+      ]
+    },
+    {
+      "key": "fables-for-the-frivolous",
+      "title": "Fables for the Frivolous",
+      "author": "LibriVox",
+      "description": "Guy Wetmore Carryl tells La Fontaine’s fables again, in light verse that always ends on a moral and a pun. Read by volunteers.",
+      "image": "fables-for-the-frivolous",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "source": "https://archive.org/details/frivolous_fables_librivox",
+      "episodes": [
+        {
+          "key": "fables-for-the-frivolous-10",
+          "title": "The Impecunious Grasshopper and the Frugal Ant",
+          "description": "The grasshopper has sung all summer and now has nothing to wear.",
+          "seconds": 152.059,
+          "bytes": 777485
+        },
+        {
+          "key": "fables-for-the-frivolous-9",
+          "title": "The Urban Rat and the Suburban Rat",
+          "description": "A rat from town invites a rat from the suburbs to dinner, and dinner is interrupted.",
+          "seconds": 131.239,
+          "bytes": 671475
+        },
+        {
+          "key": "fables-for-the-frivolous-7",
+          "title": "The Unusual Goose and the Imbecilic Woodcutter",
+          "description": "A woodcutter owns a goose that lays golden eggs, and has an idea.",
+          "seconds": 131.187,
+          "bytes": 671251
+        },
+        {
+          "key": "fables-for-the-frivolous-4",
+          "title": "The Arrogant Frog and the Superior Bull",
+          "description": "A frog would like to be as large as a bull, and tries.",
+          "seconds": 127.922,
+          "bytes": 654682
+        },
+        {
+          "key": "fables-for-the-frivolous-2",
+          "title": "The Persevering Tortoise and the Pretentious Hare",
+          "description": "A famous race, with a hare who is very sure of himself.",
+          "seconds": 142.446,
+          "bytes": 728498
+        },
+        {
+          "key": "fables-for-the-frivolous-1",
+          "title": "The Arrogant Fox and the Unapproachable Grapes",
+          "description": "The grapes again, this time in rhyme.",
+          "seconds": 155.507,
+          "bytes": 795232
+        }
+      ]
+    }
+  ]
+}
