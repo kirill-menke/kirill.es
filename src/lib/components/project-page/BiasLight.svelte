@@ -145,15 +145,16 @@
 	 * widen the page the way a larger box would), faint (an opacity of 0.065). When the TV moves
 	 * on to its next shot the shadows take on its colours over 1.2 seconds.
 	 *
-	 * Which shot is on comes from the pictures' own animations (devices/TvPicture): each starts
+	 * Which shot is on comes from the pictures' own animations (TvPicture): each starts
 	 * an iteration as it comes on, so the one furthest from the end of its iteration is the one
 	 * showing, and their animation events bubble up to the TV's box, where this sits. Without
-	 * the loop (one picture, or reduced motion) the first picture is the one shown. Until the
-	 * script has sampled them, as in the prerendered page, the light is the page's gold.
+	 * the loop (one picture, or reduced motion) the first picture is the one shown. While the set
+	 * is held on one of them (`hold`) that is the one. Until the script has sampled them, as in
+	 * the prerendered page, the light is the page's gold.
 	 */
 	import { onMount } from 'svelte';
 
-	let { srcs } = $props();
+	let { srcs, hold = null } = $props();
 
 	// The lightness every colour is drawn at, the most chroma it is given (less where sRGB has
 	// no such colour), and how much more colourful than the picture it is
@@ -167,7 +168,7 @@
 	// until the TV's pictures say otherwise)
 	let palettes = $state({});
 	let shown = $state();
-	const on = $derived(shown ?? srcs[0]);
+	const on = $derived(hold ?? shown ?? srcs[0]);
 	// The screen's place in the TV's box, as an inset, once measured
 	let screen = $state(null);
 

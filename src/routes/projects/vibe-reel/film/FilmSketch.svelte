@@ -1,21 +1,21 @@
 <script>
 	/*
-	 * The film strip drawn by hand in graphite round its screenshots (strip.js has the lines):
+	 * The film strip drawn by hand in graphite round its screenshots (film.js has the lines):
 	 * its edges, torn ends and sprocket holes, the frame lines hatched and the ending frame, the
 	 * last of `count`, boxed in. Two of its details are in the sketchbook's gold: the holes are
 	 * filled in with it and the ending frame is washed in it. It covers the whole strip, behind
-	 * the frames, in px of the strip as laid out (`size`, which TvScreens measures; until then a
+	 * the frames, in px of the strip as laid out (`size`, which Reel measures; until then a
 	 * wide page's, stretched to fit). The holes are a few shapes drawn once and used along both
 	 * rows. As the strip scrolls into view (the reel's --strip timeline) the pencil runs along
 	 * it: each stroke drawn in turn, the rows of holes, the hatching and the wash wiped on
 	 * behind it. Without scroll-driven animations, or with reduced motion, it is simply drawn.
 	 */
-	import { drawStrip, WIDE } from './strip.js';
+	import { drawFilm, WIDE } from './film.js';
 
 	let { count, size = WIDE } = $props();
 	const uid = $props.id();
 
-	const drawing = $derived(drawStrip(count, size));
+	const drawing = $derived(drawFilm(count, size));
 </script>
 
 <svg

@@ -1,30 +1,43 @@
 <script>
 	/*
-	 * "Feels native, runs on web tech": the TV app's four main screens as frames on a strip of
-	 * 35 mm film drawn by hand in graphite (StripSketch), sprocket holes along both edges and edge
-	 * print between them, and under the strip the caption of the frame in the gate, in one
-	 * place: pulling the strip on to the next frame fades its caption in where the last one fades
-	 * out. After the last screen comes an ending frame with no picture, only its border drawn and
-	 * "More to come ..." in it. The strip's lead hangs into the page's margins, so the frames line
-	 * up with the section's words. It scrolls sideways and snaps a frame to the left edge, the
+	 * An app's `screens` as frames on a strip drawn by hand in graphite, with edge print along
+	 * it, and under the strip the caption of the frame in the gate, in one place: pulling the
+	 * strip on to the next frame fades its caption in where the last one fades out. What the
+	 * strip is made of is the page's (`drawing`, a snippet given how many frames there are and
+	 * the strip's `size` as laid out: a film, a music box's card), as are the room it needs over
+	 * and under the pictures (--over, --under), the `label` a screen reader gives it, the edge
+	 * print (`print`: what stands before a frame's number, and after it on the other edge), the
+	 * words of the note over it (`note`, PullNote) and those on its last frame (`ending`).
+	 *
+	 * After the last screen comes that ending frame with no picture, only its border drawn and
+	 * the words in it. The strip's lead hangs into the page's margins, so the frames line up
+	 * with the section's words. It scrolls sideways and snaps a frame to the left edge, the
 	 * gate, where it is in full colour, each screen in turn, the last too: the strip ends with
 	 * that in the gate and the ending frame beside it, which is no stop and has no caption. The
-	 * film is cut in the frame line before the first frame and after the ending one, as far out
-	 * as the page's narrowest margin, but on all but the widest pages the ending frame still runs
-	 * on past the reel's edge at the end, so the film goes on out of sight, as its words say, and
-	 * they sit in what shows of it. The others fade as they leave the gate. A note over the strip
-	 * (PullNote) says to pull it: swipe it, drag it with the mouse, use the arrow keys once it
-	 * has the focus, click or tap a frame to bring it into the gate, or the chevrons on its ends,
-	 * each there only while the strip can go that way. The chevrons are in the pencil's hand,
-	 * bare until pointed at or focused.
+	 * strip is cut in the gap before the first frame and after the ending one, as far out as the
+	 * page's narrowest margin, but on all but the widest pages the ending frame still runs on
+	 * past the reel's edge at the end, so the strip goes on out of sight, and the words sit in
+	 * what shows of it. The others fade as they leave the gate. A note over the strip says to
+	 * pull it: swipe it, drag it with the mouse, use the arrow keys once it has the focus, click
+	 * or tap a frame to bring it into the gate, or the chevrons on its ends, each there only
+	 * while the strip can go that way. The chevrons are in the pencil's hand, bare until pointed
+	 * at or focused.
+	 *
+	 * `onmove` hears where the strip has got to, in px, at most once a frame, and `onpull` that
+	 * somebody is about to move it, inside the press or the key (a browser lets sound begin only
+	 * there; a finger's press is none yet, its tap is). `over` is drawn over the strip and stays where it is as that moves.
 	 */
 	import { tick } from 'svelte';
 	import { scrollBehavior } from '#lib/motion.js';
-	import Screen from './tv-screens/Screen.svelte';
-	import PullNote from './tv-screens/PullNote.svelte';
-	import StripSketch from './tv-screens/StripSketch.svelte';
-	import { chevron } from './tv-screens/strip.js';
-	import { screens } from './tv-screens/screens.js';
+	import { chevron } from '../sketch/strip.js';
+	import Screen from './Screen.svelte';
+	import PullNote from './PullNote.svelte';
+
+	let { screens, label, note, noteTouch, print, ending, drawing, over, onmove, onpull } =
+		$props();
+
+	// The keys that scroll it
+	const PULLS = /^(Arrow(Left|Right)|Home|End|Page(Up|Down)| )$/;
 
 	// The chevrons on the strip's ends: the way each moves it, in frames
 	const TURNS = [
@@ -41,7 +54,7 @@
 	let frames = $state([]);
 	let gates = $state([]);
 	// The ending frame, after the last screen
-	let ending = $state();
+	let last = $state();
 	// The chevrons' buttons, as TURNS
 	let turns = $state([]);
 	// Where the strip has got to, in frames: 0 with the first in the gate, 1.5 halfway from the
@@ -79,7 +92,7 @@
 	let tail = 0;
 	function measureStops() {
 		end = reel.scrollWidth - reel.clientWidth;
-		tail = ending.offsetLeft + ending.offsetWidth + frames[0].offsetLeft - reel.clientWidth;
+		tail = last.offsetLeft + last.offsetWidth + frames[0].offsetLeft - reel.clientWidth;
 		x = frames.map((frame) => Math.min(frame.offsetLeft - frames[0].offsetLeft, end));
 	}
 
@@ -95,6 +108,7 @@
 		}
 		behind = Math.min(1, left / FADE);
 		ahead = Math.min(1, Math.max(0, tail - left) / FADE);
+		onmove?.(left);
 	}
 
 	// At most once a frame, however many scroll events arrive in it
@@ -109,16 +123,19 @@
 		const observer = new ResizeObserver(() => {
 			const [first, second] = frames;
 			const height = gates[0].offsetHeight;
-			if (second && height)
+			if (second && height) {
+				const gate = getComputedStyle(gates[0]);
 				size = {
 					// From cut to cut: the leads, the screens' frames and the ending one
-					width: ending.offsetLeft + ending.offsetWidth + first.offsetLeft,
+					width: last.offsetLeft + last.offsetWidth + first.offsetLeft,
 					height,
 					frame: first.offsetWidth,
 					pitch: second.offsetLeft - first.offsetLeft,
 					lead: first.offsetLeft,
-					inset: parseFloat(getComputedStyle(gates[0]).paddingTop)
+					over: parseFloat(gate.paddingTop),
+					under: parseFloat(gate.paddingBottom)
 				};
+			}
 			measureStops();
 			locate();
 		});
@@ -151,6 +168,7 @@
 	// The mouse is only captured once it drags: until then a press can still be a click, which
 	// goes to the frame under it
 	function onpointerdown(event) {
+		onpull?.();
 		dragged = false;
 		if (event.pointerType !== 'mouse' || event.button !== 0) return;
 		drag = { x: event.clientX, left: reel.scrollLeft, from: current, moved: false };
@@ -199,23 +217,22 @@
 	}
 </script>
 
-<div class="filmstrip">
-	<PullNote />
+<div class="strip">
+	<PullNote words={note} touch={noteTouch} />
 
 	<!-- The reel and the chevrons on its ends, centred on its frames -->
 	<div class="stage">
 		<!-- A scrolling region with nothing focusable in it takes the focus itself, so that the
 		     arrow keys can scroll it. A click on a frame only does with the pointer what the keys
 		     and the chevrons do. -->
-		<!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_click_events_have_key_events,
-		     a11y_no_noninteractive_element_interactions -->
+		<!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
 		<div
 			class="reel"
 			class:dragging
 			bind:this={reel}
 			tabindex="0"
 			role="region"
-			aria-label="The TV app’s screens on a film strip"
+			aria-label={label}
 			style:--behind={behind}
 			style:--ahead={ahead}
 			{onscroll}
@@ -224,6 +241,7 @@
 			{onpointerup}
 			onpointercancel={onpointerup}
 			ondragstart={(event) => event.preventDefault()}
+			onkeydown={(event) => PULLS.test(event.key) && onpull?.()}
 			{onclick}
 		>
 			<ol
@@ -236,7 +254,7 @@
 				     custom properties change on every scrolled frame, and each change would
 				     restyle all of its thousands of lines. -->
 				<li class="drawing" aria-hidden="true">
-					<StripSketch count={screens.length + 1} {size} />
+					{@render drawing(screens.length + 1, size)}
 				</li>
 				{#each screens as s, i (s.title)}
 					<li
@@ -248,27 +266,29 @@
 					>
 						<div class="gate" bind:this={gates[i]}>
 							<span class="edge top" aria-hidden="true"
-								>VIBEREEL <b>▸</b> {i + 1}</span
+								>{print[0]} <b>▸</b> {i + 1}</span
 							>
 							<Screen src={s.src} alt={s.alt} />
 							<span class="edge bottom" aria-hidden="true"
-								>{i + 1}A <b>◂</b> 2160p</span
+								>{i + 1}A <b>◂</b> {print[1]}</span
 							>
 						</div>
 					</li>
 				{/each}
-				<!-- The ending frame: the border of one more, empty, and a promise -->
-				<li class="ending" bind:this={ending} style:--col={screens.length + 1}>
+				<!-- The ending frame: the border of one more, empty but for its words -->
+				<li class="ending" bind:this={last} style:--col={screens.length + 1}>
 					<span class="edge top" aria-hidden="true"
-						>VIBEREEL <b>▸</b> {screens.length + 1}</span
+						>{print[0]} <b>▸</b> {screens.length + 1}</span
 					>
-					<span class="more">More to come&nbsp;...</span>
+					<span class="more">{ending}</span>
 					<span class="edge bottom" aria-hidden="true"
-						>{screens.length + 1}A <b>◂</b> 2160p</span
+						>{screens.length + 1}A <b>◂</b> {print[1]}</span
 					>
 				</li>
 			</ol>
 		</div>
+
+		{@render over?.()}
 
 		{#each TURNS as { name, way, label }, w (name)}
 			<button
@@ -277,7 +297,7 @@
 				aria-label={label}
 				inert={!can(way)}
 				style:--way={way}
-				onclick={() => show(current + way)}
+				onclick={() => (onpull?.(), show(current + way))}
 			>
 				<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
 					{#each chevrons[w] as stroke, i (i)}
@@ -302,7 +322,7 @@
 </div>
 
 <style>
-	.filmstrip {
+	.strip {
 		container-type: inline-size;
 	}
 
@@ -320,6 +340,10 @@
 	}
 
 	.stage {
+		--over: var(--strip-over, 2.25rem);
+		--under: var(--strip-under, 2.25rem);
+		/* Of the pictures, down the strip */
+		--middle: calc(50% + (var(--over) - var(--under)) / 2);
 		position: relative;
 	}
 
@@ -379,7 +403,7 @@
 	}
 
 	/* The film's band behind the frames' row, from end to end, its ends torn and its corners
-	   bitten off as strip.js draws them (BITE: 14 in at the top, 12 at the bottom). Bare, it
+	   bitten off as sketch/strip.js draws them (BITE: 14 in at the top, 12 at the bottom). Bare, it
 	   only shows the reel's focus ring. */
 	.track::before {
 		content: '';
@@ -439,17 +463,17 @@
 		max-width: none;
 	}
 
-	/* "More to come ..." in the notes' italic, in graphite. It sits in the middle of what shows
+	/* The ending frame's words in the notes' italic, in graphite. They sit in the middle of what shows
 	   of the ending frame once the strip has run to its end (--seen): from the frame's left edge,
 	   a frame and a gap past the gate, to the reel's right edge short of its fade (5% of the
 	   reel), or the whole frame on the widest pages. On a narrow strip that is a sliver, so
-	   there it runs up beside the frame's edge. */
+	   there they run up beside the frame's edge. */
 	.more {
 		--seen: calc(
 			100cqw + var(--lead) - var(--frame) - var(--gap) - 0.05 * (100cqw + 2 * var(--lead))
 		);
 		position: absolute;
-		top: 50%;
+		top: var(--middle);
 		left: calc(min(100%, var(--seen)) / 2);
 		translate: -50% -50%;
 		font: italic 1.3rem/1.2 var(--font-secondary);
@@ -496,7 +520,7 @@
 	   off as the next frame along */
 	.gate {
 		position: relative;
-		padding: 2.25rem 0;
+		padding: var(--over) 0 var(--under);
 		filter: grayscale(calc(0.8 * var(--away)));
 		opacity: calc(1 - 0.5 * var(--away));
 	}
@@ -515,12 +539,12 @@
 	}
 
 	.edge.top {
-		top: 1.5rem;
+		top: calc(var(--over) - 0.75rem);
 		left: 0.2rem;
 	}
 
 	.edge.bottom {
-		bottom: 1.5rem;
+		bottom: calc(var(--under) - 0.75rem);
 		right: 0.2rem;
 	}
 
@@ -590,7 +614,7 @@
 	}
 
 	/* The chevrons, each centred on an end of the strip and on its frames, drawn in its pencil
-	   (strip.js) and bare, kept clear over the pictures by a faint halo of the paper along the
+	   (sketch/strip.js) and bare, kept clear over the pictures by a faint halo of the paper along the
 	   line. Lit (--lit), pointed at or focused, a soft disc of the sketchbook's gold wash fades
 	   in behind it and the pencil bears down: a darker, heavier line. Each is there only while
 	   the strip can go its way; otherwise it fades out and is inert, neither focusable nor
@@ -598,7 +622,7 @@
 	.turn {
 		--halo: color-mix(in srgb, var(--vr-page) 90%, transparent);
 		position: absolute;
-		top: 50%;
+		top: var(--middle);
 		width: 2.75rem;
 		height: 2.75rem;
 		margin: -1.375rem;

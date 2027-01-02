@@ -1,7 +1,7 @@
 <script>
 	/*
 	 * The hero's three features: each name in serif after its number, a muted line under it.
-	 * The numbers are written as the film strip's captions have theirs (TvScreens' .count): in
+	 * The numbers are written as the strip's captions have theirs (Reel's .count): in
 	 * the edge print's mono on a stroke of highlighter, on the name's first line.
 	 *
 	 * Sized in em, so that the stage can scale them all. The stage is the container their

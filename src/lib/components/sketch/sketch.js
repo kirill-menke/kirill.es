@@ -1,6 +1,6 @@
 /*
- * Lines drawn by hand, for the sketched devices of the VibeReel page (TvSketch and the sets
- * drawn with its pen, PhoneFrame, the soundbar) and its other drawings, mostly in the device's
+ * Lines drawn by hand, for the sketched devices of the project pages (TvSketch and the sets
+ * drawn with its pen, PhoneSketch, what stands under a hero's TV) and their other drawings, mostly in the device's
  * units: 100 to its width. The hand's wobble is seeded, so the server and the browser draw the
  * same lines.
  */

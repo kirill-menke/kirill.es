@@ -1,4 +1,4 @@
-/* The TV app's four main screens, in the section's order, for TvScreens' film strip */
+/* The TV app's four main screens, in the section's order, for the film strip (Reel) */
 import { img } from '../media.js';
 
 export const screens = [

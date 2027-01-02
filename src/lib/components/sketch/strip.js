@@ -1,32 +1,20 @@
 /*
- * The film strip drawn by hand in graphite (StripSketch.svelte), in px of the strip as TvScreens
- * lays it out: `width` long and `height` deep (the frames' row), `count` frames `pitch` apart,
- * each picture `frame` wide and `inset` in from the strip's edges, and the first `lead` in from
- * the cut. The last frame is the ending one, with no picture: the pencil draws its border. A
- * frame's stretch of film runs from the middle of the frame line before it to the middle of the
- * one after, with as many whole sprocket holes along each edge as fit it, so that every frame
- * sits the same way between them. Each part comes with its share of the drawing-on (`a` to `b`,
- * 0 to 1). The hand's wobble is seeded (sketch/sketch.js), so the server and the browser draw
- * the same lines.
+ * A strip drawn by hand in graphite, for the reels of the project pages (project-page/Reel.svelte):
+ * what VibeReel's film and VibeAmp's music card have in common, its edges, its torn ends and the
+ * empty frame it ends with; what is punched into it, each page draws itself. All in px of the strip
+ * as Reel lays it out: `width` long and `height` deep (the frames' row), `count` frames `pitch`
+ * apart, each picture `frame` wide and `over` and `under` in from the strip's edges, and the first
+ * `lead` in from the cut. The last frame is the ending one, with no picture: the pencil draws its
+ * border. Each part comes with its share of the drawing-on (`a` to `b`, 0 to 1). The hand's wobble
+ * is seeded (sketch.js), so the server and the browser draw the same lines.
  */
-import { random, rough, line } from '#lib/components/sketch/sketch.js';
+import { random, line } from './sketch.js';
 
-/* The strip of a wide page, for the first render, before TvScreens has measured its own */
-export const WIDE = { width: 3920, height: 504, frame: 736, pitch: 786, lead: 20, inset: 36 };
-
-// A sprocket hole every 1.5rem or so, its rows' middles 14px in from the edges (the film's)
-const HOLE_PITCH = 24;
-const ROW = 14;
-// The holes are a few drawn once each, used again and again in no order you could follow
-const SHAPES = 7;
-// The hatching on the frame lines keeps this far in from the edges, clear of the holes
-const CLEAR = 25;
-
-const f = (n) => n.toFixed(1);
-const pt = ([x, y]) => `${f(x)} ${f(y)}`;
+export const f = (n) => n.toFixed(1);
+export const pt = ([x, y]) => `${f(x)} ${f(y)}`;
 
 /* Strokes in order, sharing out a to b of the drawing-on between them */
-const spread = (paths, a, b, kind) =>
+export const spread = (paths, a, b, kind) =>
 	paths.map((d, i) => ({
 		d,
 		kind,
@@ -37,7 +25,7 @@ const spread = (paths, a, b, kind) =>
 /* The strip's ends are torn, its corners bitten off, as on a print that has been handled. The
    profile of one end, as [in from the cut, down]: a bite out of the top corner, the cut ragged
    on its way down, a smaller bite out of the bottom corner. The edges stop where the bites
-   start (BITE); TvScreens' clip-path cuts its focus ring the same way. */
+   start (BITE); Reel's clip-path cuts its focus ring the same way. */
 const BITE = { top: 14, bottom: 12 };
 function torn(side, { width, height }, seed, inset = 0) {
 	const rand = random(seed);
@@ -64,7 +52,7 @@ function torn(side, { width, height }, seed, inset = 0) {
 
 /* A long line at height `y` from x0 to x1 as strokes about `reach` long, a little uneven, each
    put down a little back along the one before (`overlap`) and turned by up to `tilt` */
-function along([x0, x1], y, seed, { reach, overlap, wobble, tilt, step = 28 }) {
+export function along([x0, x1], y, seed, { reach, overlap, wobble, tilt, step = 28 }) {
 	const rand = random(seed);
 	const n = Math.min(64, Math.max(1, Math.round((x1 - x0) / reach) || 1));
 	const ends = Array.from({ length: n + 1 }, (_, k) =>
@@ -79,62 +67,12 @@ function along([x0, x1], y, seed, { reach, overlap, wobble, tilt, step = 28 }) {
 	});
 }
 
-/* A sprocket hole as a wobbly loop of the pencil round 0, 0, closed a little past where it
-   started */
-const hole = (seed) =>
-	rough({ x: -5.5, y: -4, w: 11, h: 8, r: 2.6 }, seed, {
-		wobble: 0.7,
-		from: 3 + 9 * Math.abs(random(seed)()),
-		over: 5,
-		step: 3,
-		digits: 1
-	});
-
-/* The rows of holes: `shapes` (a few holes, each drawn by `hole`) and, for each row, where its
-   holes go and which shape each is ([x, y, shape]). Along a row each frame's holes are spaced
-   evenly over its stretch; those the cut at either end would go through are left out. */
-function holes({ width, height, count, frame, pitch, lead }, seed) {
-	const n = Math.max(1, Math.round(pitch / HOLE_PITCH));
-	const step = pitch / n;
-	const start = lead - (pitch - frame) / 2;
-	const xs = Array.from({ length: count * n }, (_, k) => start + (k + 0.5) * step).filter(
-		(x) => x > 22 && x < width - 22
-	);
-	const rand = random(seed);
-	return {
-		shapes: Array.from({ length: SHAPES }, (_, j) => hole(seed + j)),
-		rows: [ROW, height - ROW].map((y) =>
-			xs.map((x) => [+f(x), y, Math.floor(Math.abs(rand()) * SHAPES)])
-		)
-	};
-}
-
-/* Pencil hatching over every frame line between the rows of holes, the half ones at the cut
-   ends too: strokes rising to the right, a little uneven in spacing and slope */
-function hatching({ width, height, count, frame, pitch, lead }, seed) {
-	const rand = random(seed);
-	const gap = pitch - frame;
-	const strokes = [];
-	for (let k = 0; k <= count; k++) {
-		const x0 = Math.max(2, lead + k * pitch - gap + 2.5);
-		const x1 = Math.min(width - 2, lead + k * pitch - 2.5);
-		if (x1 - x0 < 2) continue;
-		const rise = (x1 - x0) * 0.85;
-		for (let y = CLEAR + rise; y < height - CLEAR; y += 4.2 + rand() * 0.7) {
-			const a = [x0 + rand() * 0.6, y + rand() * 0.8];
-			const b = [x1 + rand() * 0.6, y - rise + rand() * 1.2];
-			strokes.push(`M${pt(a)}L${pt(b)}`);
-		}
-	}
-	return strokes.join('');
-}
-
 /* The ending frame's border: round where the other frames have their pictures */
-const blank = ({ height, count, frame, pitch, lead, inset }) => ({
+const blank = ({ height, count, frame, pitch, lead, over, under }) => ({
 	x: lead + (count - 1) * pitch,
-	y: inset,
+	y: over,
 	w: frame,
-	h: height - 2 * inset
+	h: height - over - under
 });
 
 /* The same box `d` further in all round */
@@ -172,13 +110,11 @@ const bitten = (i, width, inset = 0) => {
 	return [b, width - b];
 };
 
-/* The drawing for a strip of `count` frames laid out as `layout`, the last the ending one:
-   each edge quick strokes that cross where they meet, gone over once more and lighter, the torn
-   ends gone over twice, the holes pencilled in, the frame lines hatched and the ending frame
-   boxed in the same quick strokes, gone over once more, over a wash of gold. As `strokes`,
-   each drawn on along its length; `holes`, each row wiped on from the left over its share in
-   `wipes`; and the `hatching` and the ending frame's `wash`, wiped on likewise, the wash while
-   its box is drawn. */
+/* The strip of `count` frames laid out as `layout`, the last the ending one: each edge quick
+   strokes that cross where they meet, gone over once more and lighter, the torn ends gone over
+   twice, and the ending frame boxed in the same quick strokes, gone over once more, over a wash of
+   the sketchbook's. As `strokes`, each drawn on along its length, and the ending frame's `wash`,
+   wiped on while its box is drawn. */
 export function drawStrip(count, layout) {
 	const size = { ...layout, count };
 	const { width, height } = size;
@@ -213,17 +149,11 @@ export function drawStrip(count, layout) {
 			...spread([...light, ...again], 0.45, 0.75, 'again'),
 			...spread(boxedAgain, 0.6, 0.75, 'again')
 		],
-		holes: holes(size, 301),
-		wipes: [
-			[0.05, 0.5],
-			[0.15, 0.6]
-		],
-		hatching: { d: hatching(size, 401), a: 0.6, b: 1 },
 		wash: { d: washed(ending), a: 0.45, b: 0.75 }
 	};
 }
 
-/* The chevron on a button at either end of the strip (TvScreens), in the pencil's hand,
+/* The chevron on a button at either end of the strip (Reel), in the pencil's hand,
    pointing on (`way` 1) or back (-1), in a 24 × 24 box rather than the strip's px. As the
    strip's edges are, each arm is a quick stroke of its own, the two crossing at the tip, and
    the pair is gone over once more, lighter. Its strokes, as { d, kind }: 'line' for the first

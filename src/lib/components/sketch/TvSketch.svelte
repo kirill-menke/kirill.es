@@ -20,8 +20,8 @@
 	 *  set drawn round a screen of its own (the Shape-shifter's) */
 	export const PLACE = { ...SCREEN, height: H };
 
-	/** How far in from the drawing's left and right the outline runs, in its units: where the
-	 *  soundbar under the VibeReel page's hero TV runs its own */
+	/** How far in from the drawing's left and right the outline runs, in its units: where
+	 *  what stands under a hero's TV runs its own (BarSketch) */
 	export const SIDES = [BODY.x, 100 - RIGHT];
 
 	const LINES = [
@@ -171,8 +171,8 @@
 		animation: write 400ms 1360ms ease-out both;
 	}
 
-	/* The set's light, lit: a set's user gives its colour as --vr-light (the VibeReel page
-	   does, for the sets it draws); without one it stays the empty ring the pen drew. A dot
+	/* The set's light, lit: a set's user gives its colour as --vr-light (the project pages
+	   do, for the sets they draw); without one it stays the empty ring the pen drew. A dot
 	   inside the ring with a little glow, coming on once the set is drawn, with the hero's
 	   picture (its --power-at). */
 	.light {

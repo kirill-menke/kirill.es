@@ -1,17 +1,12 @@
 <script module>
-	import { rough, path } from '#lib/components/sketch/sketch.js';
-	import TvSketchPen, {
-		HAND,
-		outline,
-		opening,
-		shade
-	} from '#lib/components/sketch/TvSketchPen.svelte';
+	import { rough, path } from './sketch.js';
+	import TvSketchPen, { HAND, outline, opening, shade } from './TvSketchPen.svelte';
 
 	/*
 	 * The drawing, in the window's units: 100 wide, the line 1 in from its edges. A title bar
 	 * 6.4 deep with the window's three lights and the address in it, then the page's 16:9
 	 * opening, 1.6 in from the sides and the foot; the corners as tight as the sketched TV's.
-	 * Worked out once (see #lib/components/sketch/sketch.js).
+	 * Worked out once (see sketch.js).
 	 */
 	const SCREEN = { x: 2.6, y: 7.4, w: 94.8, h: (94.8 * 9) / 16, r: 0.73 };
 	const BOTTOM = SCREEN.y + SCREEN.h + 1.6;
@@ -56,18 +51,19 @@
 
 <script>
 	/*
-	 * A browser window drawn by the hand that drew the sketched TV (#lib/components/sketch), as it
+	 * A browser window drawn by the hand that drew the sketched TV, as it
 	 * comes on: a wobbly outline round tight corners gone over once more on its own, the title
-	 * bar's three lights and the address with its padlock in fine ink, the address then
+	 * bar's three lights and the address with its padlock in fine ink, the `address` then
 	 * written in, the page's opening drawn round, and short ticks of shading along its foot and
 	 * round the corner, over a flat cream wash that has slipped a little off the lines. Like
 	 * the sketched TV it is drawn round a page given after it, `.glass`, which it places.
 	 */
+	let { address } = $props();
 </script>
 
 <span class="wash" aria-hidden="true"></span>
 <TvSketchPen h={H} lines={LINES} shading={SHADING} />
-<span class="address" aria-hidden="true">vibereel</span>
+<span class="address" aria-hidden="true">{address}</span>
 
 <style>
 	/* 1.6 round the page inside the line, the title bar over it */

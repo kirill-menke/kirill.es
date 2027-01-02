@@ -12,7 +12,7 @@
 	 * Where the phone is only a link to the app (`tap`: a phone's layout), the note says what
 	 * to do, "click on screen", smaller so that the longer words end where the stage does.
 	 */
-	import BrushArrow from './BrushArrow.svelte';
+	import BrushArrow from '../../sketch/BrushArrow.svelte';
 
 	let { go, tap = false } = $props();
 </script>

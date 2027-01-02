@@ -2,8 +2,8 @@
 	import { rough, hatch, path } from './sketch.js';
 
 	/*
-	 * The hand of the sketched soundbar under the hero's TV (Soundbar.svelte on the VibeReel
-	 * page) at a TV's scale, for the sketched sets (TvSketch, and the Shape-shifter's browser)
+	 * The hand of the sketched soundbar under the VibeReel page's TV (its outline is BarSketch's,
+	 * which VibeAmp's amplifier has as well) at a TV's scale, for the sketched sets (TvSketch, and the Shape-shifter's browser)
 	 * to draw with sketch.js. On a hero-sized set (about 800px wide, 8.2px to its unit) it is
 	 * the soundbar's in px: the outline wobbles by up to 1, through a point every 9, and runs
 	 * on 26 past where it began; gone over again by 1.4, on 44 past; the screen's edge, drawn

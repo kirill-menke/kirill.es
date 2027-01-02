@@ -1,5 +1,5 @@
 <script module>
-	import { random, rough } from '#lib/components/sketch/sketch.js';
+	import { random, rough } from './sketch.js';
 
 	/*
 	 * The drawing, in the phone's units: 100 wide and, with 6 round a screen of the iPhone's
@@ -52,12 +52,14 @@
 	 * An iPhone drawn in ink as the page loads round what it is given to show (`children`: the
 	 * live app and its poster): a wobbly outline gone over twice, the screen's edge, the
 	 * buttons, hatching down its shaded side, over a cream wash that has slipped a little off
-	 * the lines. `screen` binds the screen inside it, for measuring it.
+	 * the lines. `screen` binds the screen inside it, for measuring it. While it is `bare` only
+	 * what it shows is there, no longer held to the screen: the app that has left it for
+	 * another device.
 	 */
-	let { screen = $bindable(), children } = $props();
+	let { bare = false, screen = $bindable(), children } = $props();
 </script>
 
-<div class="phone">
+<div class="phone" class:bare>
 	<span class="wash" aria-hidden="true"></span>
 	<svg
 		viewBox="0 0 100 {H.toFixed(2)}"
@@ -91,6 +93,15 @@
 		overflow: hidden;
 		border-radius: 10cqw;
 		background: var(--color-device-screen);
+	}
+
+	.bare > :is(.wash, svg) {
+		opacity: 0;
+	}
+
+	.bare > .screen {
+		overflow: visible;
+		background: none;
 	}
 
 	.wash,

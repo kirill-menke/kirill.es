@@ -1,77 +1,47 @@
 <script>
 	/*
-	 * The page's header: title, subtitle, and the stage, with the link to the source at its top,
-	 * over the features (hero/SourceLink.svelte). On the stage stand the set, the sketched TV
-	 * with the bias light on the wall behind it (hero/BiasLight.svelte) and the soundbar under
-	 * it, and beside it (under it on a narrow stage) the three things VibeReel does that a
-	 * Jellyfin client usually doesn't, numbered (hero/Features.svelte).
+	 * A project page's header: its `title`, its `blurb`, and the stage, with the page's one link
+	 * (`link`, AsideLink) at its top, over the features. On the stage stand the set, the sketched
+	 * TV with the bias light on the wall behind it (BiasLight) and what stands under it
+	 * (`below`: a soundbar, an amplifier), and beside it (under it on a narrow stage) the three
+	 * `features` that set the app apart, numbered (Features). The TV shows the three `shots` in
+	 * turn, or stays on one of them (`hold`).
 	 *
 	 * The set is the container its parts are sized against (cqw, the set being 100 wide) and the
-	 * one the soundbar's container queries ask about; the stage, which lays out the set and the
-	 * features, puts them side by side from 880 px.
+	 * one that container queries of what stands under the TV ask about; the stage, which lays out
+	 * the set and the features, puts them side by side from 880 px.
 	 */
+	import { DRAWN } from '../sketch/TvSketchPen.svelte';
 	import TvFrame from './TvFrame.svelte';
-	import Soundbar from './Soundbar.svelte';
-	import { DRAWN } from '#lib/components/sketch/TvSketchPen.svelte';
-	import SourceLink from './hero/SourceLink.svelte';
-	import BiasLight from './hero/BiasLight.svelte';
-	import Features from './hero/Features.svelte';
-	import { REPO, img } from './media.js';
+	import AsideLink from './AsideLink.svelte';
+	import BiasLight from './BiasLight.svelte';
+	import Features from './Features.svelte';
 
-	const TV = [img('tv-home'), img('tv-detail'), img('tv-player')];
-	const BLURB =
-		'A Jellyfin client for the TV, the iPhone and the browser, with an optional backend for Sonarr and Radarr. On LG webOS TVs it plays the original file, untouched.';
-	// What sets it apart, each in a line from the section that tells more. A line is given in
-	// its phrases: on a phone it breaks between them (Features).
-	const FEATURES = [
-		{
-			name: 'Play while downloading',
-			line: [
-				'reel-api has qBittorrent fetch a title in order,',
-				'first and last pieces first,',
-				'so it plays right away.'
-			]
-		},
-		{
-			name: 'In-app YouTube trailers',
-			line: [
-				'Up to 4K and in the original language,',
-				'straight from YouTube into its own player.'
-			]
-		},
-		{
-			name: 'One backend for all devices',
-			line: ['The TV, the iPhone and the browser', 'share one engine and one reel-api.']
-		}
-	];
+	let { title, blurb, shots, alt, hold = null, link, features, below } = $props();
 </script>
 
 <header class="hero">
-	<h1 class="page-heading">VibeReel.</h1>
-	<p class="page-subtitle">{BLURB}</p>
+	<h1 class="page-heading">{title}.</h1>
+	<p class="page-subtitle">{blurb}</p>
 
 	<!-- The TV's screen powers on once its frame is drawn (TvSketchPen's DRAWN) -->
 	<div class="stage" style:--power-at="{DRAWN}ms">
 		<div class="meta">
-			<SourceLink href={REPO} />
+			<AsideLink {...link} />
 		</div>
 		<div class="set">
 			<div class="tv-box">
-				<BiasLight srcs={TV} />
-				<TvFrame
-					srcs={TV}
-					alt="VibeReel on the TV: home screen with Continue Watching"
-					eager
-				>
+				<BiasLight srcs={shots} {hold} />
+				<TvFrame srcs={shots} {alt} {hold} eager>
 					<div class="crt" aria-hidden="true"><i></i></div>
 				</TvFrame>
 			</div>
-			<div class="soundbar">
-				<Soundbar />
+			<div class="below">
+				{@render below()}
 			</div>
 		</div>
 		<div class="features">
-			<Features features={FEATURES} />
+			<Features {features} />
 		</div>
 	</div>
 </header>
@@ -109,7 +79,7 @@
 	}
 
 	/* In a window under 1024px the stage is the stacked one (the page's column is then under
-	   880px wide): the source link is its first row and reads as the blurb's last word, so it
+	   880px wide): the link is its first row and reads as the blurb's last word, so it
 	   stands close under the blurb, and the set soon after it */
 	@media (width < 1024px) {
 		.hero .page-subtitle {
@@ -121,7 +91,7 @@
 		}
 	}
 
-	/* The bottom margin leaves room for the soundbar's note */
+	/* The bottom margin leaves room for the note under what stands below the TV */
 	.set {
 		container-type: inline-size;
 		width: 100%;
@@ -133,8 +103,8 @@
 		position: relative;
 	}
 
-	/* Under the TV and as wide as it, the bar's outline under the TV's */
-	.soundbar {
+	/* Under the TV and as wide as it, so that the outlines run under each other */
+	.below {
 		width: 100cqw;
 		margin: 1rem auto 0;
 	}
@@ -165,7 +135,7 @@
 		}
 	}
 
-	/* The source link, at the top of the stage: a row of its own above the set, and from
+	/* The link, at the top of the stage: a row of its own above the set, and from
 	   1000 px over the features' column (the set's 60 and the features' gap of 6, or 9, to its
 	   left), moved up beside the TV's top and scaled up about its left edge, where the note's
 	   arrow comes in. A stage that is side by side but narrower than that (the page's 950px
@@ -180,7 +150,7 @@
 		transform-origin: 0 50%;
 	}
 
-	/* Over the stacked set the link brings its own room under it (SourceLink) */
+	/* Over the stacked set the link brings its own room under it (AsideLink) */
 	@container (width < 880px) {
 		.meta {
 			margin-bottom: 0;

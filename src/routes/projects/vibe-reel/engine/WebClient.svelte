@@ -1,10 +1,10 @@
 <script>
 	/*
-	 * The web client's page, for the browser window drawn round it (BrowserSketch): the app's
+	 * The web client's page, for the browser window drawn round it (sketch/BrowserSketch): the app's
 	 * bar over the phone's Home and player screens, side by side, shot in the panes' own shape.
 	 * It fills the box it is given, and everything inside is sized in its own container units.
 	 */
-	import { shots } from './shared.js';
+	import { shots } from './devices.js';
 </script>
 
 <div class="page">

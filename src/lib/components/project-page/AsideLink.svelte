@@ -1,28 +1,34 @@
 <script>
 	/*
-	 * The link to the source, as an aside in the notes' hand: italic serif. Where it stands
-	 * beside the set or over its corner (a stage from 880 px, Hero), the "try it out" note's
-	 * brush arrow hangs under it, rising from beside the TV to the first letter.
+	 * The hero's one link (`words`, to `href`), as an aside in the notes' hand: italic serif.
+	 * Where it stands beside the set or over its corner (a stage from 880 px, Hero), the "try it
+	 * out" note's brush arrow hangs under it, rising from beside the TV to the first letter.
 	 *
 	 * Where the set stands under it and the features under that (a narrower stage: a phone, a
 	 * tablet), there is nothing beside it for an arrow to come from. There the words are marked
 	 * instead, lying on the band of the sketchbook's gold that a pointer otherwise sweeps on
 	 * behind them, and a short flick of the same brush after them points out of the page.
 	 */
-	import BrushArrow from '../phone-note/BrushArrow.svelte';
+	import BrushArrow from '../sketch/BrushArrow.svelte';
 
-	let { href } = $props();
+	let { href, words } = $props();
 
-	// From beside the TV, low on the left, curving up to just under the "S"
+	const external = $derived(/^https?:/.test(href));
+
+	// From beside the TV, low on the left, curving up to just under the first letter
 	const ARROW = 'M2 30C28 34 62 28 76 5';
 	// After the words: up and out to the right
 	const OUT = 'M2.5 16.5C8 15.5 13 11 16.5 3.5';
 </script>
 
-<a {href} target="_blank" rel="noopener noreferrer">
+<a
+	{href}
+	target={external ? '_blank' : undefined}
+	rel={external ? 'noopener noreferrer' : undefined}
+>
 	<svg class="lead" viewBox="0 0 80 36" aria-hidden="true" focusable="false"
 		><BrushArrow d={ARROW} max={4.6} head={10} spread={0.55} seed={11} /></svg
-	><span class="words">Source on GitHub</span><svg
+	><span class="words">{words}</span><svg
 		class="out"
 		viewBox="0 0 20 20"
 		aria-hidden="true"

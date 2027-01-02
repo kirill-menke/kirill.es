@@ -8,8 +8,13 @@
 	 * into the first when the set is switched on, --power-at in (the hero's, once its frame is
 	 * drawn; any other set is on from the start); -2 shots per source equal +1 modulo three, so
 	 * each follows the one before. The snow comes once a shot, on the same clock.
+	 *
+	 * `hold` is one of the sources, for as long as the set is to stay on it: it fades in over the
+	 * loop, which runs on behind it.
 	 */
-	let { srcs, alt, eager = false } = $props();
+	import { fade } from '#lib/motion.js';
+
+	let { srcs, alt, hold = null, eager = false } = $props();
 
 	// The loop gives each screen a third of it, so only three sources cycle; with any other
 	// count only the first is shown
@@ -32,6 +37,9 @@
 {#if cycling}
 	<span class="snow" aria-hidden="true"></span>
 {/if}
+{#if hold}
+	<img src={hold} alt="" width="1280" height="720" transition:fade={{ duration: 400 }} />
+{/if}
 
 <style>
 	img {
@@ -50,7 +58,7 @@
 
 	/* On the loop's clock: three shots long, a quarter shot in as the set is switched on
 	   (--power-at), two shots back per source. Until then each is held at its start, so that
-	   the first is the one on (for hero/BiasLight, which goes by the pictures' animations).
+	   the first is the one on (for BiasLight, which goes by the pictures' animations).
 	   Each shot is held to the end and cut, under the snow. */
 	.cycle {
 		opacity: 0;

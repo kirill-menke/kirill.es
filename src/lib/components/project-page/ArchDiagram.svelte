@@ -1,16 +1,18 @@
 <script>
 	/*
-	 * How VibeReel fits together, sketched in pencil on the page's sketchbook paper: the TV, the
-	 * NAS, the phone and browser and the internet, the boxes in each and the edges between them,
-	 * the optional parts dashed. A still drawing: nothing in it is picked or pointed at.
+	 * How an app fits together, sketched in pencil on the page's sketchbook paper: the machines,
+	 * the boxes in each and the edges between them, the optional parts dashed. A still drawing:
+	 * nothing in it is picked or pointed at.
 	 *
-	 * It is drawn twice from arch/data.js, and the window picks one. A wide page gets the
+	 * It is drawn twice, from `landscape` and `portrait` (the page's arch/data.js, which says what
+	 * a layout is made of), and the window picks one. A wide page gets the
 	 * landscape drawing, the machines side by side; narrower than its 760px (a tablet) it
 	 * scrolls sideways under a hint, out to the ticket's edges, where it fades out. A phone
 	 * (a window under 640px, the page's own breakpoint) gets the portrait drawing, the same
-	 * machines one under another in the width of its column: nothing to scroll sideways.
+	 * machines one under another in the width of its column: nothing to scroll sideways. `title`
+	 * and `desc` say it in words, for who cannot see it.
 	 */
-	import { landscape, portrait } from './arch/data.js';
+	let { landscape, portrait, title, desc } = $props();
 
 	const uid = $props.id();
 </script>
@@ -18,14 +20,8 @@
 <!-- One layout's drawing; `id` keeps its title, description and arrowhead apart from the other's -->
 {#snippet drawing(layout, id)}
 	<svg viewBox={layout.view.join(' ')} role="img" aria-labelledby="{id}-title {id}-desc">
-		<title id="{id}-title">VibeReel architecture</title>
-		<desc id="{id}-desc">
-			The TV app Direct Plays files from Jellyfin on the NAS and sends audio to the soundbar
-			as a bitstream. An optional root companion service on the TV switches picture modes. The
-			optional reel-api on the NAS sits in front of Sonarr and Radarr, which search through
-			Prowlarr, and of qBittorrent, which it has download in order. The iPhone PWA and the web
-			client reach Jellyfin and reel-api.
-		</desc>
+		<title id="{id}-title">{title}</title>
+		<desc id="{id}-desc">{desc}</desc>
 
 		<!-- Heads drawn like the lines: open chevrons that carry the line on to their tip
 		     (arch/data.js stops every line a head short of its target) -->
@@ -153,13 +149,11 @@
 	.arch {
 		--color-background-tile: var(--vr-paper);
 		--color-background: transparent;
-		--color-font-dark: #3a342b;
-		--color-font-light: #8b8171;
-		--color-border: #6f675a;
-		--vr-ink: #2f2a23;
-		--vr-muted: #5f5748;
-		--vr-cream: rgb(230 180 80 / 0.13);
-		--vr-edge: #5c5446;
+		--color-font-light: var(--vr-pencil-faint);
+		--vr-ink: var(--vr-pencil-ink);
+		--vr-muted: var(--vr-pencil-soft);
+		--vr-cream: var(--vr-box);
+		--vr-edge: var(--vr-pencil);
 		--panel-color: var(--vr-paper);
 		--panel-image: var(--vr-paper-grain);
 		container-type: inline-size;
@@ -169,7 +163,7 @@
 	/* The drawing's darker gold, set on what the panel holds, so the ticket's perforation round
 	   it stays in the panel palette's gold */
 	.arch > * {
-		--vr-gold: #4c4538;
+		--vr-gold: var(--vr-pencil-box);
 	}
 
 	svg {
@@ -200,7 +194,7 @@
 
 	/* The wide drawing has a min-width and scrolls sideways inside its panel, under a hint that
 	   shows once the panel is narrower than that. The hint is in the notes' hand, italic and
-	   in lower case, as the film strip's own hint is. */
+	   in lower case, as the strip's own hint is. */
 	.scroll {
 		overflow-x: auto;
 	}
@@ -252,7 +246,7 @@
 
 	.group {
 		fill: var(--color-background);
-		stroke: rgb(76 69 56 / 0.45);
+		stroke: var(--vr-pencil-frame);
 		stroke-width: 1.3;
 		stroke-linejoin: round;
 	}

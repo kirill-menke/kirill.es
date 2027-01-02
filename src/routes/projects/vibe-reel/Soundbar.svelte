@@ -1,51 +1,12 @@
 <script module>
 	import { random, rough } from '#lib/components/sketch/sketch.js';
-	import { SIDES } from '#lib/components/sketch/TvSketch.svelte';
 
 	/*
-	 * The drawing, in px of each part as it is measured. The line runs 1.5 in from the bar's
-	 * edges and is gone over once more a little inside it, round a cream wash slipped to the
-	 * right and down; the display's edge runs 1 in from its box; each grille is a patch hatched
-	 * both ways inside a light edge. The hand's wobble is seeded (see sketch.js).
+	 * The drawing, in px of each part as it is measured. The bar itself is BarSketch's; the
+	 * display's edge runs 1 in from its box; each grille is a patch hatched both ways inside a
+	 * light edge. The hand's wobble is seeded (see sketch.js).
 	 */
 	const f = (v) => v.toFixed(1);
-	// Rounder corners on a taller bar
-	const corner = (h) => Math.min(12, h / 3.2);
-
-	function drawBody(w, h) {
-		const r = corner(h);
-		const line = { x: 1.5, y: 1.5, w: w - 3, h: h - 3, r };
-		const length = 2 * (line.w + line.h - 4 * r) + 2 * Math.PI * r;
-		return {
-			wash: { x: 4, y: 3.5, w: w - 3, h: h - 3, r },
-			body: rough(line, 7, { wobble: 1, from: 30, over: 26, step: 9, digits: 1 }),
-			again: rough({ x: 2, y: 2.2, w: w - 3.8, h: h - 4, r }, 23, {
-				wobble: 1.4,
-				from: length * 0.62,
-				over: 44,
-				step: 9,
-				digits: 1
-			}),
-			shade: shading(w, h, r, 11)
-		};
-	}
-
-	// Short strokes inside the line along the base, from under the display on, and on up the
-	// right end: the side in shade, as on the sketched TV
-	function shading(w, h, r, seed) {
-		const rand = random(seed);
-		const strokes = [];
-		for (let x = w * 0.45; x < w - r - 1; x += 4.4) {
-			const y = h - 2.7 + rand() * 0.3;
-			strokes.push(`M${f(x)} ${f(y)}l${f(3.2 + rand() * 0.4)} ${f(-3.3 - rand() * 0.3)}`);
-		}
-		for (let y = h - r - 1; y > h * 0.3; y -= 4.4) {
-			const x = w - 6.1 + rand() * 0.3;
-			strokes.push(`M${f(x)} ${f(y)}l${f(3.3 + rand() * 0.3)} ${f(-3.2 - rand() * 0.4)}`);
-		}
-		return strokes;
-	}
-
 	const drawDisplay = (w, h) =>
 		rough({ x: 1, y: 1, w: w - 2, h: h - 2, r: 6 }, 5, {
 			wobble: 0.6,
@@ -100,18 +61,20 @@
 	 * Then the display's readout and legends are written in by hand, one by one: Direct Play
 	 * and what reaches the TV untouched, in four columns (video, HDR, audio, subtitles). The
 	 * last legend, TRANSCODE, stays faint, never gone over in ink, and a hand-written note
-	 * points at it (soundbar/Note.svelte).
+	 * points at it (UnderNote).
 	 *
-	 * The bar is given the TV's width and keeps as far in from its left and right as the TV's
-	 * outline runs (TvSketch's SIDES), so that its outline runs under the TV's. Each part is
-	 * drawn once it is measured, in an SVG of its size that lets the pointer through and may
+	 * The bar is given the TV's width and its outline runs under the TV's (BarSketch). Each part
+	 * is drawn once it is measured, in an SVG of its size that lets the pointer through and may
 	 * draw past its edges; until then (as when prerendering) the readout and legends are there
 	 * undrawn. On a narrow set the display takes the whole bar, the legends spread across it
 	 * under the readout, TRANSCODE at the right end; on a phone it holds the legends alone,
 	 * without the readout.
 	 */
-	import Note from './soundbar/Note.svelte';
+	import BarSketch, { MARGIN } from '#lib/components/sketch/BarSketch.svelte';
+	import UnderNote from '#lib/components/project-page/UnderNote.svelte';
 
+	// From the note's end up to just under the bar, below TRANSCODE
+	const ARROW = 'M204 36C222 35 230 24 232 6';
 	const lit = ['HEVC', 'AV1', 'HDR10', 'Dolby Vision', 'DD+', 'Atmos', 'PGS'];
 
 	let bodyW = $state(0);
@@ -138,23 +101,6 @@
 	{/if}
 {/snippet}
 
-{#snippet body(w, h)}
-	{@const lines = drawBody(w, h)}
-	<rect
-		class="wash"
-		x={lines.wash.x}
-		y={lines.wash.y}
-		width={lines.wash.w}
-		height={lines.wash.h}
-		rx={lines.wash.r}
-	/>
-	<path class="line" d={lines.body} pathLength="1" />
-	<path class="line again" d={lines.again} pathLength="1" />
-	{#each lines.shade as d, i (i)}
-		<path class="shade" {d} pathLength="1" style:--i={i} />
-	{/each}
-{/snippet}
-
 {#snippet display(w, h)}
 	<path class="edge" d={drawDisplay(w, h)} pathLength="1" />
 {/snippet}
@@ -178,13 +124,8 @@
 	</span>
 {/snippet}
 
-<div
-	class="body"
-	style:margin-inline="calc({SIDES[0]}% - 1.5px) calc({SIDES[1]}% - 1.5px)"
-	bind:clientWidth={bodyW}
-	bind:clientHeight={bodyH}
->
-	{@render art(body, bodyW, bodyH)}
+<div class="body" style:margin-inline={MARGIN} bind:clientWidth={bodyW} bind:clientHeight={bodyH}>
+	<BarSketch w={bodyW} h={bodyH} />
 	{@render speaker(0)}
 	<div class="display" bind:clientWidth={displayW} bind:clientHeight={displayH}>
 		{@render art(display, displayW, displayH)}
@@ -199,7 +140,7 @@
 			{/each}
 			<li class="off" style="--i: {lit.length + 1}">
 				<span class="name">Transcode</span><span class="visually-hidden">: never on</span>
-				<Note />
+				<UnderNote words="the one that never lights up" arrow={ARROW} tip={232} />
 			</li>
 		</ul>
 	</div>
@@ -345,27 +286,12 @@
 		}
 	}
 
-	.wash {
-		fill: color-mix(in srgb, var(--vr-cream) 92%, transparent);
-	}
-
-	/* The sketched TV's pen, as heavy in px as it draws a hero-sized set: about 1.1 the
-	   outline, 0.7 gone over, 0.9 the screen's edge and 0.5 the hatching (TvSketchPen), so
-	   that set and bar read as one drawing */
+	/* The bar's pen (BarSketch), 0.9 for the display's edge as for a sketched TV's screen */
 	path {
 		fill: none;
 		stroke: var(--vr-ink);
 		stroke-linecap: round;
 		stroke-linejoin: round;
-	}
-
-	.line {
-		stroke-width: 1.1;
-	}
-
-	.again {
-		stroke-width: 0.7;
-		opacity: 0.55;
 	}
 
 	.edge {
@@ -382,21 +308,12 @@
 		opacity: 0.5;
 	}
 
-	.shade {
-		stroke-width: 0.5;
-		opacity: 0.7;
-	}
-
 	@media (prefers-reduced-motion: no-preference) {
-		/* Drawn in order, as the sketched TV is: the outline, again, the display's edge, the
-		   grilles' edges and their hatching one way then the other, the shading */
+		/* Drawn in order, as the sketched TV is: after the bar's outline (BarSketch) the
+		   display's edge, the grilles' edges and their hatching one way then the other */
 		path {
 			stroke-dasharray: 1;
 			animation: draw 720ms var(--at, 0ms) cubic-bezier(0.55, 0.1, 0.35, 1) both;
-		}
-
-		.again {
-			--at: 280ms;
 		}
 
 		.edge {
@@ -409,19 +326,11 @@
 			animation-duration: 320ms;
 		}
 
-		/* Stroke after stroke, the grilles' 9.6ms apart and the shading's 5.6ms */
-		.mesh,
-		.shade {
-			animation-duration: 48ms;
-			animation-timing-function: linear;
-		}
-
+		/* Stroke after stroke, 9.6ms apart */
 		.mesh {
 			--at: calc(760ms + var(--i) * 9.6ms);
-		}
-
-		.shade {
-			--at: calc(960ms + var(--i) * 5.6ms);
+			animation-duration: 48ms;
+			animation-timing-function: linear;
 		}
 
 		/* Then the pen writes in the readout and the legends, one by one, TRANSCODE last, as

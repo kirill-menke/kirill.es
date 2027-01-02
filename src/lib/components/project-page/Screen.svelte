@@ -1,6 +1,6 @@
 <script>
 	/*
-	 * One screenshot as a frame of the film strip shows it: the picture alone, no TV round it,
+	 * One screenshot as a frame of a page's strip (Reel) shows it: the picture alone, no TV round it,
 	 * its edges dissolving into the paper (see the styles). It shows `<name>-bleed.webp`, the
 	 * shot run on past its edges, for `src`.
 	 */
@@ -58,7 +58,7 @@
 		padding: var(--pad);
 		overflow: hidden;
 		mask:
-			url('/project-previews/vibe-reel/dissolve-mask.png') 0 0 / 100% 100% no-repeat,
+			url('/project-previews/dissolve-mask.png') 0 0 / 100% 100% no-repeat,
 			linear-gradient(to right, var(--ramp)),
 			linear-gradient(to bottom, var(--ramp));
 		mask-composite: intersect;

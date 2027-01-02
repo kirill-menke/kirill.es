@@ -1,20 +1,20 @@
 <script>
 	/*
 	 * A 16:9 TV drawn in ink (#lib/components/sketch/TvSketch, which draws itself round the
-	 * glass and places it), showing one source, or cycling through three in a loop
-	 * (devices/TvPicture). What it is given to show (`children`, the hero's power-on) goes in
-	 * the glass over the picture, so it covers the screen and nothing else.
+	 * glass and places it), showing one source, or cycling through three in a loop, unless it is
+	 * to `hold` one of them (TvPicture). What it is given to show (`children`, the hero's
+	 * power-on) goes in the glass over the picture, so it covers the screen and nothing else.
 	 */
-	import TvSketch from '#lib/components/sketch/TvSketch.svelte';
-	import TvPicture from './devices/TvPicture.svelte';
+	import TvSketch from '../sketch/TvSketch.svelte';
+	import TvPicture from './TvPicture.svelte';
 
-	let { srcs, alt, eager = false, children } = $props();
+	let { srcs, alt, hold = null, eager = false, children } = $props();
 </script>
 
 <div class="tv">
 	<TvSketch />
 	<div class="glass">
-		<TvPicture {srcs} {alt} {eager} />
+		<TvPicture {srcs} {alt} {hold} {eager} />
 		{@render children?.()}
 	</div>
 </div>

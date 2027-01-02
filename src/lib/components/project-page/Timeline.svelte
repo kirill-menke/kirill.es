@@ -1,10 +1,12 @@
 <script>
 	/*
-	 * The trailer pipeline as a timeline, read left to right from pressing play to the first
-	 * frame: a node per stage on a level rail, the stage's words above it and a note pencilled
-	 * under it (a timing or an aside, in the italic of the page's other notes). In a panel too
-	 * narrow for a column per stage (a phone) the rail stands up along the left edge and each
-	 * note follows its stage's words.
+	 * What happens between a press and its picture or sound, as a timeline read left to right: a
+	 * node per stage on a level rail, the stage's words above it and a note pencilled under it (a
+	 * timing or an aside, in the italic of the page's other notes). In a panel too narrow for a
+	 * column per stage (a phone) the rail stands up along the left edge and each note follows its
+	 * stage's words.
+	 *
+	 * A stage is `{ title, text, time, note }`: `time` is written large, the note after it.
 	 *
 	 * Each stage draws the rail from its node to the next one's, so the stages can be as wide or
 	 * tall as their words make them.
@@ -12,31 +14,20 @@
 	let { stages } = $props();
 
 	const last = $derived(stages.length - 1);
-	// The notes, a stage each: `time` is written large, the note after it. A number stays with
-	// its unit where a line ends (no-break spaces), as in the stages' words.
-	const NOTES = [
-		{ time: '0\u00a0s', note: 'you press play, and both streams set off' },
-		{ note: 'a straight copy, so nothing is lost' },
-		{ note: 'the TV starts long before it ends' },
-		{ time: '~4–5\u00a0s', note: 'to the first frame, under 1\u00a0s once cached' }
-	];
 </script>
 
 <figure class="timeline vr-panel">
 	<ol style:--stages={stages.length}>
 		{#each stages as stage, i (stage.title)}
-			{@const n = NOTES[i]}
 			<li>
 				<div class="what">
 					<strong>{stage.title}</strong>
 					<span class="text">{stage.text}</span>
 				</div>
-				{#if n}
-					<p class="aside">
-						{#if n.time}<span class="time">{n.time}</span>{/if}
-						<span class="note">{n.note}</span>
-					</p>
-				{/if}
+				<p class="aside">
+					{#if stage.time}<span class="time">{stage.time}</span>{/if}
+					<span class="note">{stage.note}</span>
+				</p>
 				{#if i < last}
 					<span class="rail" aria-hidden="true"></span>
 				{/if}
